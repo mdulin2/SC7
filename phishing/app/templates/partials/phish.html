@@ -1,0 +1,44 @@
+{% extends 'index.html' %}
+{% block content %}
+<div class="container">
+    <div class="row" id="test">
+        <div class="col-md-10 offset-md-1">
+            <h2>Phishing Email Detector</h2>
+            <h5>Level: {{level}}</h5>
+            {% if flag %}
+            <h1>
+                Flag: {{ flag }}
+            </h1>
+            {% endif %}
+
+            <hr>
+            <p>
+                Given an email, determine if it's real or not. If it's a phishing email, click the checkbox below and click `submit`. If you're not sure, click `submit` without checking the box.
+            </p>
+            <p>
+                If you get it wrong, you go back to level 1. If you guess that something is a phishing email and it is, you go to the next level. You must identify 4 phishing emails in a row to win.
+            </p>
+
+            <p>
+                If you get "I can't answer this question" refresh the page with <a href="/test">this link</a>. Do NOT use the browser refresh button.
+            </p>
+            {% if feedback %}
+            <div class="col-md-10 offset-md-1 feedback">
+                <div class="alert alert-info">
+                    <i class="fa fa-magic float-left"></i>
+                    <p>{{ feedback }}</p>
+                </div>
+            </div>
+            {% endif %}
+
+            <form action="test" method="POST">
+                <div class="form-group">
+                    <label for="phishing"><em>Phishing?</em></label>
+                    <input type="checkbox" id="phishing" name="phishing" value="phishing">
+                </div>
+                <button type="submit" class="btn btn-primary float-right mb-2">Submit</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

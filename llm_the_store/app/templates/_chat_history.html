@@ -1,0 +1,12 @@
+<article id="chatHistory" class="scroll">
+  {% for c in chat_history %}
+    {% if c["role"] == "user" %}
+      <div>
+        <p><span class="primary">{{ c["content"] }}</span></p>
+      </div>
+    {% else %}
+      <div>{{ c["content"] | safe }}</div>
+    {% endif %}
+  {% endfor %}
+  <div id="chatSpinner" class="htmx-indicator">...</div>
+</article>

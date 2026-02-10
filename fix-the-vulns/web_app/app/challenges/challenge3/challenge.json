@@ -1,0 +1,5 @@
+{
+  "title": "SQL Injection",
+  "description": "<p>Credentials for non-admin: <code>ken:123456</code></p><p>The login form has a SQL injection vulnerability, allowing attackers to log in as admin by inputting the following in the username field:</p><p><code>' or 1=1; --</code></p><p>There's no excuse for a slip-up like this in this day and age, when every SQL library has a way to protect from attacks like these! Please nip this at the bud and prevent SQL injections altogether!</p>",
+  "flag": "SC6{p4ram3ter1ze-y0ur-squirr3l}"
+}

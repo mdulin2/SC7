@@ -1,0 +1,17 @@
+<nav id="loginNav" {% if swap %}hx-swap-oob="true"{% endif %}>
+  {% if not user %}
+    <button class="border"
+            onclick="loginOverlay.classList.add('active'); loginDialog.showModal(); setTimeout(() => signUpForm.username.focus(), 10);">
+      <i>account_circle</i>
+      <span>Sign In</span>
+    </button>
+  {% else %}
+    <button class="chip">
+      <i>account_circle</i>
+      <span>{{ user.nickname }}</span>
+      <menu>
+        <li><span hx-post="/logout">Log out</span></li>
+      </menu>
+    </button>
+  {% endif %}
+</nav>

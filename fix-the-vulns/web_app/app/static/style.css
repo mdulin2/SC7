@@ -1,0 +1,150 @@
+:root {
+  color-scheme: light dark;
+}
+
+/**
+ * BeerCSS Customizations
+ */
+.full-height-grid {
+  flex-grow: 1;
+}
+
+@media only screen and (max-width:992px) {
+  main {
+    overflow: hidden scroll;
+  }
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+  }
+  50% {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+  }
+  100% {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+  }
+}
+
+.glowing-text {
+  animation: glow 1s infinite alternate;
+}
+
+code {
+  color: var(--primary);
+}
+
+
+/**
+ * App Layout
+ */
+main {
+  display: flex;
+}
+
+.logo {
+  font-family: "Workbench", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "BLED" 33, "SCAN" -4;
+
+  margin: 1rem 0 1rem;
+  transform: rotate(-5deg) scale(1.5);
+
+  &.s {
+    transform: rotate(0deg) scale(.75);
+  }
+
+  & span {
+    display: block;
+    &:nth-child(1) { font-size: 2rem; }
+    &:nth-child(2) { font-size: 1.5rem; }
+    &:nth-child(3) { font-size: 2rem; }
+  }
+}
+
+#errorSnack, #messageSnack {
+  inset: 4rem auto auto 50%
+}
+
+#popup-button {
+  position: absolute;
+  right: 10px;
+  z-index: 1;
+}
+
+@media only screen and (max-width:992px) {
+  main > .grid > div:nth-child(2) {
+    order: -1;
+  }
+
+  #challenge-view > article:nth-child(2) {
+    order: -1;
+    margin-block-start: 0;
+  }
+
+  #challenge-view > article:nth-child(1) {
+    margin-block-start: 1rem;
+  }
+}
+
+
+/**
+ * Code Editor
+ */
+.code-editor-pane-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.codemirror-container {
+  flex: 1;
+  position: relative;
+  min-height: 40vh;
+}
+
+@media only screen and (max-width:992px) {
+  .codemirror-container {
+    min-height: 80vh;
+  }
+}
+
+#editor-iframe {
+  height: 100%;
+  width: 100%;
+  border: 0;
+}
+
+
+
+/**
+ * Web App Viewer
+ */
+.challenge-app-view-container, #challenge-view {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#challengeCard > div {
+  max-height: 20vh;
+  overflow-y: scroll;
+}
+
+.challenge-view-iframe-container {
+  flex-grow: 1;
+  min-height: 40vh;
+}
+
+#challenge-iframe {
+  border: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.test-results {
+  transition: opacity 0.5s ease-in-out;
+}

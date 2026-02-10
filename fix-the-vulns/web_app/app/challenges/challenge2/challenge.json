@@ -1,0 +1,5 @@
+{
+  "title": "Hidden Input",
+  "description": "<p>This store uses a hidden input as the source-of-truth for an item's price. This lets you set the item's price by tampering with the HTML form! The item's price should be fetched server-side.</p><p>Can you fix it? While you're at it, add input validation to prevent negative quantities, too!</p>",
+  "flag": "SC6{d0nt-trust-th3-cl1ent}"
+}

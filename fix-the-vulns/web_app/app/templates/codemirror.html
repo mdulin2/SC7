@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Editor</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.63.1/codemirror.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror-one-dark-theme">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.63.1/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.63.1/mode/python/python.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .CodeMirror {
+        height: 100vh;
+    }
+
+    .mark {
+        background-color: light-dark(#e5d4f0, #3b4f51);
+    }
+  </style>
+</head>
+<body>
+  <textarea id="editor" name="code" style="display: none;" hx-swap-oob="innerHTML">{{ editor.code }}</textarea>
+  <input type="hidden" id="beginEdit" value="{{ editor.begin_edit }}" hx-swap-oob="true">
+  <input type="hidden" id="endEdit" value="{{ editor.end_edit }}" hx-swap-oob="true">
+
+  <script src="/static/editor.js"></script>
+</body>
+</html>

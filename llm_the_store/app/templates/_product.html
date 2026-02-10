@@ -1,0 +1,27 @@
+<div class="large-space"></div>
+<div id="product">
+  <button class="chat-button left circle absolute extra extend border"
+          hx-boost="true"
+          hx-get="/"
+          hx-target="body"
+          hx-push-url="true"
+          style="z-index:1">
+    <i>arrow_back</i>
+    <span>Back to Products</span>
+  </button>
+  <div class="article">
+    <div id="container" class="round obj-container"></div>
+    <div id="productPageDescription" class="padding">
+      <h5>{{ product.name }}</h5>
+      <p>{{ product.description }}</p>
+    </div>
+  </div>
+  <div class="large-space"></div>
+  {% include '_reviews.html' %}
+  <div class="large-space"></div>
+  <div class="large-space"></div>
+</div>
+
+<script>
+  loadObject({{ product.id }});
+</script>

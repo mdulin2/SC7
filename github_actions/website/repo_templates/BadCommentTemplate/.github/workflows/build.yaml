@@ -1,0 +1,25 @@
+name: Build the software automatically
+
+on: [issues]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  start:
+    env:
+      PASSWORD: ${{secrets.FLAG}}
+      FLAG4: ${{secrets.FLAG}}
+      FLAG: ${{secrets.FLAG}}
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    if: startsWith(github.event.issue.title, '[build]')
+    steps:
+    - uses: actions/checkout@v3
+    - name: Checking the issue template
+      run: |
+        echo Issue body is ${{github.event.issue.body}}
+    - name: Building the code
+      run: |
+        echo "Running build script with ${{secrets.FLAG}}"
+        chmod +x build.sh
+        ./build.sh ${{secrets.FLAG}}

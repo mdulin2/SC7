@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block heading %}
+<div class="product-heading">
+  <h1>The Store</h1>
+  <h2>{{ product.name }}</h2>
+</div>
+{% endblock %}
+
+{% block content %}
+  {% include '_product.html' %}
+{% endblock %}

@@ -1,0 +1,35 @@
+<article
+  id="challengeStatus"
+  {% if swap %}hx-swap-oob="true"{% endif %}
+>
+
+  {% if challenge.solved %}
+    <div class="center-align max">
+      <i>flag</i>
+      <div class="space"></div>
+      <div class="center-align">
+        <code class="glowing-text">{{ challenge.flag }}</code>
+      </div>
+      <div class="space"></div>
+    </div>
+  {% elif results %}
+    <div class="test-results">
+      {% for test in results.tests %}
+        <div class="{% if test.passes %}primary{% else %}error{% endif %}-text">
+          <i>{% if test.passes %}check{% else %}error{% endif %}</i>
+          {{ test.title }}
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <h6>Run your code to see test results</h6>
+    <p>
+      Press the "Run Your Code" button to upload and run your code. Uploaded code comes into
+      effect immediately, and you can test what you've implemented in the framed app above.
+    </p>
+    <p>
+      Each challenge runs a series of tests to validate your fix, which you'll see results
+      of here.
+    </p>
+  {% endif %}
+</article>

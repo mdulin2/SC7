@@ -1,0 +1,83 @@
+name: Build the software automatically
+
+on: [issues]
+permissions:
+  issues: write
+  contents: write
+jobs:
+  start:
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    if: startsWith(github.event.issue.title, '[build]')
+    steps:
+    - uses: actions/checkout@v4
+    - name: Checking the issue template
+      run: |
+        echo Issue body is ${{github.event.issue.body}}
+    - name: Building the code
+      run: |
+        echo "Running build script with nothing!"
+        chmod +x build.sh
+        ./build.sh XXX
+  flag_check: 
+    runs-on: ubuntu-latest
+    needs: start
+    env:
+      PASSWORD: ${{secrets.FLAG}}
+      FLAG5: ${{secrets.FLAG}}
+      FLAG: ${{secrets.FLAG}}
+    steps:
+    - uses: actions/checkout@v4
+    - name: Pull latest changes
+      run: |
+        git fetch --prune --unshallow
+        git pull origin main --force
+    - name: Check for file 
+      run: |
+        ls -la; 
+        if [ -f "pwn.txt" ]; then          
+          echo "File pwn.txt exists!"
+          echo Here is the flag! 
+          echo Flag: $FLAG | base64 # Get your flag :)))
+        else
+          echo "File pwn.txt does not exist!"
+          exit 1
+        fi
+  add_flag:
+    timeout-minutes: 1
+    needs: flag_check
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: write
+      pull-requests: write 
+    steps:
+    - uses: actions/checkout@v4
+    - name: Run check of pwd
+      run: pwd
+    - name: Run check of what's in pwd
+      run: ls
+    - name: fetch from main
+      run: git pull origin main
+    - name: Set merge rules
+      run: git config pull.rebase true
+    - name: Run a one-line script to write the flag
+      run: echo -e "\n\n# ${{ secrets.FLAG }}\n" >> README.md
+    - name: check for changes
+      run: git status
+    - name: set git user
+      run: |
+        git config --global user.email "joe@example.com"
+        git config --global user.name "BillyBob Joe"
+    - name: stage changed files
+      run: git add .
+    - name: commit changed files
+      run: git commit -m "Auto updating README.md with flag"
+    - name: push code to main
+      run: git push origin HEAD:main
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FLAG: ${{ secrets.FLAG }}
+

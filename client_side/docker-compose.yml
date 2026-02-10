@@ -1,0 +1,15 @@
+
+version: '2'
+services:
+  web-app:
+    build:
+      context: ./web-app
+      dockerfile: Dockerfile-nginx
+    ports:
+      - "8091:80"
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile-python
+    ports:
+      - "5001:5000"

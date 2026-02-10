@@ -1,0 +1,50 @@
+<html>
+<head>
+<title>Spot the Phish</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="https://unpkg.com/htmx.org@1.9.9"></script>
+</head>
+
+<body class="alt">
+    <nav class="navbar navbar-toggleable-md navbar-light fixed-top" id="navbar-main">
+        <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="/" hx-boost="true">
+            <i class="fa fa-cube"></i>
+        </a>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="masthead">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-10 offset-md-1">
+                    <div class="site-heading">
+                        <h1 class="heading">
+                            Spot the Phish
+                        </h1>
+                        <span class="subheading">
+                            Can you spot the phishing email?
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="content">
+        {% block content %}{% endblock %}
+    </section>
+</body>
+</html>
+

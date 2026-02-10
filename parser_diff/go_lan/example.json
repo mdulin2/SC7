@@ -1,0 +1,26 @@
+{
+    "store_name": "Fresh Market",
+    "location": "123 Main St",
+    "items": [
+        {
+            "id": 1,
+            "name": "Banana",
+            "category": "Fruits",
+            "price": 0.99,
+            "in_stock": true,
+            "quantity": 4000,
+            "unit_type": "lb",
+            "expiry_date": "2024-01-20"
+        },
+        {
+            "id": 2,
+            "name": "Milk",
+            "category": "Dairy",
+            "price": 3.99,
+            "in_stock": true,
+            "quantity": 50,
+            "unit_type": "gallon"
+        }
+    ],
+    "last_updated": "2024-01-10T15:04:05Z"
+}

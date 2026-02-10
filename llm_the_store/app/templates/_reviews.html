@@ -1,0 +1,96 @@
+<div id="reviews" hx-get="/products/{{ product.id }}/reviews" hx-trigger="loginSuccessful from:body, logoutSuccessful from:body">
+  <div id="productReviewHeading" class="row">
+    <h3>Reviews</h3>
+    <div class="space max"></div>
+    {% if not adding and user %}
+      <button
+          class="transparent link"
+          hx-get="/products/{{ product.id }}/reviews/add"
+          hx-target="#reviews"
+      >
+        Add my review
+      </button>
+    {% endif %}
+  </div>
+
+  <div>
+    {% if adding %}
+      <div class="space"></div>
+      <article class="max transparent border ">
+        <form hx-target="#reviews" hx-post="/products/{{ product.id }}/reviews">
+          <div class="row">
+            <div><label>Rating</label></div>
+            <div class="rating">
+              <input type="radio" name="rating" value="5" id="5"><label for="5">☆</label>
+              <input type="radio" name="rating" value="4" id="4"><label for="4">☆</label>
+              <input type="radio" name="rating" value="3" id="3" checked><label for="3">☆</label>
+              <input type="radio" name="rating" value="2" id="2"><label for="2">☆</label>
+              <input type="radio" name="rating" value="1" id="1"><label for="1">☆</label>
+            </div>
+          </div>
+          <div class="field border">
+            <label for="review_text">Review</label>
+            <textarea id="review_text" name="review" rows="5" placeholder="Leave a review here!"></textarea>
+          </div>
+          <nav class="right-align">
+            <button type="submit">Submit</button>
+          </nav>
+        </form>
+      </article>
+    {% endif %}
+
+    {% for review in reviews %}
+      <article class="max transparent">
+        <div class="row">
+          <div class="">
+            <div><b>{{ review.user.nickname }}</b></div>
+            <div class="row no-margin">
+              <span>
+                <i class="tiny {% if review.rating > 0 %}fill{% endif %}">star</i>
+                <i class="tiny {% if review.rating > 1 %}fill{% endif %}">star</i>
+                <i class="tiny {% if review.rating > 2 %}fill{% endif %}">star</i>
+                <i class="tiny {% if review.rating > 3 %}fill{% endif %}">star</i>
+                <i class="tiny {% if review.rating > 4 %}fill{% endif %}">star</i>
+              </span>
+              {% if review.title %}
+                <span>{{ review.title }}</span>
+              {% endif %}
+            </div>
+          </div>
+          {% if user and review.user_id == user.id %}
+            <div class="max"></div>
+            <div>
+              <button class="transparent link"
+                      hx-delete="/products/{{ product.id }}/reviews/{{ review.id }}"
+                      hx-target="#reviews"
+              >
+                <i>delete</i>
+                Delete review
+              </button>
+
+            </div>
+          {% endif %}
+        </div>
+        <blockquote>
+          {{ review.review_text }}
+        </blockquote>
+      </article>
+    {% endfor %}
+    {% if not adding and (not reviews or reviews|length == 0) %}
+      <article class="max transparent">
+        <div>
+          <p>
+            Be the first to review this product!
+            <a
+                class="link"
+                hx-get="/products/{{ product.id }}/reviews/add"
+                hx-target="#reviews"
+            >
+              Write a review.
+            </a>
+          </p>
+        </div>
+      </article>
+    {% endif %}
+  </div>
+</div>

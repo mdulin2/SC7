@@ -1,0 +1,10 @@
+<article
+  id="challengeView"
+  class="challenge-view-iframe-container"
+  {% if swap %}hx-swap-oob="true"{% endif %}
+>
+  <button id="popup-button" class="transparent circle" onclick="window.open('/challenges/{{ challenge.chal_id }}/app', '_blank')">
+    <i>open_in_new</i>
+  </button>
+  <iframe id="challenge-iframe" src="/challenges/{{ challenge.chal_id }}/app"></iframe>
+</article>

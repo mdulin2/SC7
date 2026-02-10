@@ -1,0 +1,10 @@
+{% with swap=True %}
+  {% include "_challenge_status.html" %}
+  {% include "_nav.html" %}
+{% endwith %}
+
+{% if message %}
+<div id="messageSnack" class="snackbar primary top active" hx-swap-oob="true">
+  {{ message }}
+</div>
+{% endif %}

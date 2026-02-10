@@ -1,0 +1,7 @@
+{% with swap=True %}
+  {% include '_nav_login_button.html' %}
+{% endwith %}
+
+{% if error %}
+<output id="loginFlashMessage" class="invalid" hx-swap-oob="true">{{ error }}</output>
+{% endif %}

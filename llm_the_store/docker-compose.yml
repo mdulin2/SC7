@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "1337:8000"
+    volumes:
+      - ./app:/app
+    environment:
+      FLASK_RUN_HOST: 0.0.0.0

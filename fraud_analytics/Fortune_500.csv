@@ -1,0 +1,501 @@
+Rank,Company,State,Employees,Revenue ,Valuation,Profits 
+483,Regions Financial,Alabama,"20,073","$7,531 ","$17,346 ","$2,245 "
+494,Vulcan Materials,Alabama,"11,974","$7,315 ","$22,827 ",$576 
+163,Avnet,Arizona,"15,300","$24,311 ","$4,130 ",$692 
+171,Freeport-McMoRan,Arizona,"25,600","$22,780 ","$58,530 ","$3,468 "
+247,Reliance Steel & Aluminum,Arizona,"14,750","$17,025 ","$15,142 ","$1,840 "
+266,Opendoor Technologies,Arizona,"2,570","$15,567 ","$1,131 ","($1,353)"
+308,Carvana,Arizona,"16,600","$13,604 ","$1,761 ","($1,587)"
+309,Republic Services,Arizona,"40,000","$13,511 ","$42,763 ","$1,488 "
+379,Insight Enterprises,Arizona,"13,448","$10,431 ","$4,833 ",$281 
+454,ON Semiconductor,Arizona,"31,055","$8,326 ","$35,560 ","$1,902 "
+457,Taylor Morrison Home,Arizona,"3,000","$8,225 ","$4,144 ","$1,053 "
+490,Knight-Swift Transportation Holdings,Arizona,"28,300","$7,429 ","$9,106 ",$771 
+1,Walmart,Arkansas,"2,100,000","$611,289 ","$397,475 ","$11,680 "
+80,Tyson Foods,Arkansas,"142,000","$53,282 ","$21,096 ","$3,238 "
+182,Murphy USA,Arkansas,"10,550","$21,266 ","$5,621 ",$673 
+280,J.B. Hunt Transport Services,Arkansas,"37,151","$14,814 ","$18,208 ",$969 
+4,Apple,California,"164,000","$394,328 ","$2,609,039 ","$99,803 "
+8,Alphabet,California,"190,234","$282,836 ","$1,330,201 ","$59,972 "
+10,Chevron,California,"43,846","$246,252 ","$311,093 ","$35,465 "
+31,Meta Platforms,California,"86,482","$116,609 ","$549,484 ","$23,200 "
+47,Wells Fargo,California,"238,000","$82,859 ","$141,188 ","$13,182 "
+48,Walt Disney,California,"195,800","$82,722 ","$182,920 ","$3,145 "
+62,Intel,California,"131,900","$63,054 ","$136,268 ","$8,014 "
+63,HP,California,"58,000","$62,983 ","$28,919 ","$3,203 "
+64,TD Synnex,California,"28,500","$62,344 ","$9,061 ",$651  - 
+82,Cisco Systems,California,"83,300","$51,557 ","$214,109 ","$11,812 "
+98,Qualcomm,California,"51,000","$44,200 ","$142,252 ","$12,936 "
+123,Broadcom,California,"20,000","$33,203 ","$267,473 ","$11,495 "
+126,Molina Healthcare,California,"15,000","$31,974 ","$15,586 ",$792 
+127,Uber Technologies,California,"32,800","$31,877 ","$63,840 ","($9,141)"
+129,Netflix,California,"12,800","$31,616 ","$153,858 ","$4,492 "
+133,Salesforce,California,"79,390","$31,352 ","$199,780 ",$208 
+137,Visa,California,"26,500","$29,310 ","$475,307 ","$14,957 "
+148,PayPal Holdings,California,"29,900","$27,518 ","$85,917 ","$2,419 "
+150,Gilead Sciences,California,"17,000","$27,281 ","$103,614 ","$4,592 "
+152,Nvidia,California,"26,196","$26,974 ","$686,092 ","$4,368 "
+154,Amgen,California,"25,200","$26,323 ","$129,089 ","$6,552 "
+155,Applied Materials,California,"33,000","$25,785 ","$103,806 ","$6,525 "
+167,Advanced Micro Devices,California,"25,000","$23,601 ","$157,738 ","$1,320 "
+180,PG&E,California,"26,010","$21,680 ","$32,154 ","$1,800 "
+221,Western Digital,California,"65,000","$18,793 ","$12,029 ","$1,500 "
+223,Ross Stores,California,"101,000","$18,696 ","$36,302 ","$1,512 "
+233,Adobe,California,"29,239","$17,606 ","$176,769 ","$4,756 "
+234,Block,California,"12,428","$17,532 ","$41,329 ",($541)
+240,Lam Research,California,"17,700","$17,227 ","$71,532 ","$4,605 "
+241,Edison International,California,"13,110","$17,220 ","$27,010 ",$612 
+248,Live Nation Entertainment,California,"20,550","$16,681 ","$16,211 ",$296 
+265,Gap,California,"95,000","$15,616 ","$3,693 ",($202)
+285,Sempra,California,"15,785","$14,439 ","$47,563 ","$2,138 "
+295,Farmers Insurance Exchange,California,"11,344","$14,092 ",,($314)
+312,Pacific Life,California,"3,950","$13,360 ",,$763 
+313,VMware,California,"38,300","$13,350 ","$53,496 ","$1,314 "
+321,Intuit,California,"21,850","$12,726 ","$125,076 ","$2,066 "
+393,Ebay,California,"11,600","$9,795 ","$23,821 ","($1,269)"
+416,KLA,California,"14,140","$9,212 ","$55,277 ","$3,322 "
+437,Williams-Sonoma,California,"16,800","$8,674 ","$8,057 ","$1,128 "
+438,Chipotle Mexican Grill,California,"104,958","$8,635 ","$47,186 ",$899 
+440,LPL Financial Holdings,California,"6,415","$8,601 ","$15,914 ",$846 
+450,Airbnb,California,"6,811","$8,399 ","$79,682 ","$1,893 "
+456,Franklin Resources,California,"9,800","$8,275 ","$13,480 ","$1,292 "
+458,A-Mark Precious Metals,California,381,"$8,159 ",$815 ,$133 
+471,Sanmina,California,"36,000","$7,891 ","$3,559 ",$256 
+481,First American Financial,California,"21,153","$7,605 ","$5,750 ",$263 
+484,Activision Blizzard,California,"13,000","$7,528 ","$67,126 ","$1,513 "
+488,Skechers U.S.A.,California,"11,450","$7,445 ","$7,379 ",$373 
+491,SVB Financial Group,California,"8,553","$7,401 ",$54 ,"$1,672 "
+497,Equinix,California,"12,097","$7,263 ","$66,873 ",$704 
+499,ServiceNow,California,"20,433","$7,245 ","$94,338 ",$325 
+500,Robert Half International,California,"16,300","$7,238 ","$8,677 ",$658 
+109,Arrow Electronics,Colorado,"22,300","$37,124 ","$7,278 ","$1,427 "
+249,DISH Network,Colorado,"14,200","$16,679 ","$4,956 ","$2,303 "
+269,Ball,Colorado,"21,000","$15,349 ","$17,326 ",$719 
+276,DCP Midstream,Colorado,"1,910","$14,993 ","$8,701 ","$1,052 "
+329,Ovintiv,Colorado,"1,744","$12,464 ","$8,772 ","$3,637 "
+340,Liberty Media,Colorado,"7,283","$12,164 ","$9,130 ","$1,815 "
+342,Qurate Retail,Colorado,"24,683","$12,106 ",$406 ,"($2,594)"
+348,Newmont,Colorado,"14,600","$11,915 ","$38,947 ",($429)
+349,VF,Colorado,"27,650","$11,842 ","$8,904 ","$1,387 "
+357,DaVita,Colorado,"70,000","$11,610 ","$7,332 ",$560 
+15,Cigna Group,Connecticut,"70,231","$180,516 ","$75,901 ","$6,668 "
+79,Charter Communications,Connecticut,"101,700","$54,022 ","$60,477 ","$5,055 "
+128,Philip Morris International,Connecticut,"79,800","$31,762 ","$150,946 ","$9,048 "
+174,Hartford Financial Services Group,Connecticut,"18,800","$22,362 ","$21,817 ","$1,815 "
+227,Stanley Black & Decker,Connecticut,"54,200","$18,004 ","$12,333 ","$1,063 "
+235,Synchrony Financial,Connecticut,"18,500","$17,526 ","$12,709 ","$3,016 "
+243,Booking Holdings,Connecticut,"21,492","$17,090 ","$99,859 ","$3,058 "
+306,Otis Worldwide,Connecticut,"69,000","$13,685 ","$35,015 ","$1,253 "
+326,Amphenol,Connecticut,"91,000","$12,623 ","$48,591 ","$1,902 "
+355,United Rentals,Connecticut,"24,600","$11,642 ","$27,460 ","$2,105 "
+367,W.R. Berkley,Connecticut,"8,186","$11,167 ","$16,402 ","$1,381 "
+369,EMCOR Group,Connecticut,"35,500","$11,076 ","$7,754 ",$406 
+423,GXO Logistics,Connecticut,"112,000","$8,993 ","$5,993 ",$197 
+478,XPO,Connecticut,"39,500","$7,718 ","$3,685 ",$666 
+250,DuPont,Delaware,"23,000","$16,549 ","$32,895 ","$5,868 "
+28,Fannie Mae,District of Columbia,"8,000","$121,596 ",$475 ,"$12,923 "
+132,Danaher,District of Columbia,"80,000","$31,471 ","$183,764 ","$7,209 "
+70,World Fuel Services,Florida,"5,214","$59,043 ","$1,585 ",$114 
+78,Publix Super Markets,Florida,"242,000","$54,942 ",,"$2,918 "
+119,Lennar,Florida,"12,012","$33,671 ","$29,726 ","$4,614 "
+121,Jabil,Florida,"250,000","$33,478 ","$11,750 ",$996 
+151,AutoNation,Florida,"23,600","$26,985 ","$6,301 ","$1,377 "
+187,NextEra Energy,Florida,"15,300","$20,956 ","$153,196 ","$4,147 "
+196,Carrier Global,Florida,"52,000","$20,421 ","$38,199 ","$3,534 "
+217,Mosaic,Florida,"13,570","$19,125 ","$15,438 ","$3,583 "
+246,L3Harris Technologies,Florida,"46,000","$17,062 ","$37,277 ","$1,062 "
+279,CSX,Florida,"22,542","$14,853 ","$61,330 ","$4,166 "
+283,Fidelity National Information Services,Florida,"69,000","$14,528 ","$32,160 ","($16,720)"
+294,Icahn Enterprises,Florida,"20,041","$14,101 ","$18,283 ",($183)
+317,Crown Holdings,Florida,"26,000","$12,943 ","$9,934 ",$727 
+345,Ryder System,Florida,"48,300","$12,011 ","$4,147 ",$867 
+359,Fidelity National Financial,Florida,"21,759","$11,556 ","$9,508 ","$1,136 "
+363,Raymond James Financial,Florida,"17,000","$11,308 ","$20,086 ","$1,509 "
+389,Chewy,Florida,"19,400","$10,099 ","$15,959 ",$49 
+394,MasTec,Florida,"32,000","$9,778 ","$7,441 ",$33 
+402,Darden Restaurants,Florida,"178,956","$9,630 ","$18,884 ",$953 
+435,Hertz Global Holdings,Florida,"25,000","$8,685 ","$5,252 ","$2,059 "
+446,ODP,Florida,"25,000","$8,491 ","$1,806 ",$166 
+489,Landstar System,Florida,"1,449","$7,440 ","$6,457 ",$431 
+495,Watsco,Florida,"7,238","$7,274 ","$12,354 ",$601 
+20,Home Depot,Georgia,"471,600","$157,403 ","$299,534 ","$17,105 "
+37,United Parcel Service,Georgia,"404,700","$100,338 ","$166,189 ","$11,548 "
+85,Delta Air Lines,Georgia,"95,000","$50,582 ","$22,392 ","$1,318 "
+100,Coca-Cola,Georgia,"82,500","$43,004 ","$268,361 ","$9,542 "
+138,Southern,Georgia,"27,562","$29,279 ","$75,948 ","$3,524 "
+179,Genuine Parts,Georgia,"58,000","$22,096 ","$23,559 ","$1,183 "
+183,WestRock,Georgia,"50,500","$21,257 ","$7,759 ",$945 
+207,Aflac,Georgia,"12,882","$19,502 ","$39,467 ","$4,201 "
+259,PulteGroup,Georgia,"6,524","$16,229 ","$13,073 ","$2,617 "
+268,Asbury Automotive Group,Georgia,"13,000","$15,434 ","$4,557 ",$997 
+320,Norfolk Southern,Georgia,"19,300","$12,745 ","$48,257 ","$3,270 "
+324,AGCO,Georgia,"25,600","$12,651 ","$10,119 ",$890 
+351,Mohawk Industries,Georgia,"40,900","$11,737 ","$6,368 ",$25 
+384,Assurant,Georgia,"13,700","$10,193 ","$6,354 ",$277 
+401,Intercontinental Exchange,Georgia,"8,911","$9,636 ","$58,372 ","$1,446 "
+408,Newell Brands,Georgia,"28,000","$9,459 ","$5,145 ",$197 
+409,Graphic Packaging Holding,Georgia,"24,000","$9,440 ","$7,829 ",$522 
+425,Global Payments,Georgia,"25,000","$8,976 ","$27,761 ",$112 
+474,NCR,Georgia,"35,000","$7,844 ","$3,304 ",$60 
+53,Albertsons,Idaho,"195,750","$71,887 ","$11,132 ","$1,620 "
+136,Micron Technology,Idaho,"48,000","$30,758 ","$66,036 ","$8,687 "
+451,Boise Cascade,Idaho,"6,840","$8,387 ","$2,506 ",$858 
+27,Walgreens Boots Alliance,Illinois,"262,500","$132,703 ","$29,836 ","$4,337 "
+35,Archer Daniels Midland,Illinois,"41,181","$101,556 ","$43,530 ","$4,340 "
+44,State Farm Insurance,Illinois,"60,519","$89,328 ",,"($6,654)"
+73,AbbVie,Illinois,"50,000","$58,054 ","$281,151 ","$11,836 "
+81,Deere,Illinois,"82,239","$52,577 ","$122,346 ","$7,131 "
+84,Allstate,Illinois,"54,250","$51,412 ","$29,180 ","($1,311)"
+96,United Airlines Holdings,Illinois,"92,795","$44,955 ","$14,474 ",$737 
+99,Abbott Laboratories,Illinois,"115,000","$43,653 ","$175,984 ","$6,933 "
+117,US Foods Holding,Illinois,"29,000","$34,057 ","$8,568 ",$265 
+131,Mondelez International,Illinois,"91,000","$31,496 ","$95,050 ","$2,717 "
+153,Kraft Heinz,Illinois,"37,000","$26,485 ","$47,448 ","$2,363 "
+166,CDW,Illinois,"15,100","$23,749 ","$26,337 ","$1,115 "
+169,McDonald's,Illinois,"150,000","$23,183 ","$204,534 ","$6,177 "
+190,Jones Lang LaSalle,Illinois,"103,300","$20,862 ","$6,926 ",$655 
+218,Exelon,Illinois,"19,063","$19,078 ","$41,651 ","$2,170 "
+260,Illinois Tool Works,Illinois,"46,000","$15,932 ","$74,209 ","$3,034 "
+272,W.W. Grainger,Illinois,"24,500","$15,228 ","$34,622 ","$1,547 "
+273,Discover Financial Services,Illinois,"20,200","$15,202 ","$25,635 ","$4,392 "
+274,Baxter International,Illinois,"60,000","$15,113 ","$20,504 ","($2,433)"
+319,LKQ,Illinois,"45,000","$12,794 ","$15,171 ","$1,149 "
+360,Conagra Brands,Illinois,"18,000","$11,536 ","$17,902 ",$888 
+361,Univar Solutions,Illinois,"9,746","$11,475 ","$5,521 ",$545 
+365,CF Industries Holdings,Illinois,"2,659","$11,186 ","$14,206 ","$3,346 "
+374,Molson Coors Beverage,Illinois,"16,600","$10,701 ","$11,360 ",($175)
+383,Ulta Beauty,Illinois,"35,750","$10,209 ","$27,390 ","$1,242 "
+418,Motorola Solutions,Illinois,"20,000","$9,112 ","$47,917 ","$1,363 "
+443,Arthur J. Gallagher,Illinois,"43,640","$8,551 ","$40,955 ","$1,114 "
+445,Dover,Illinois,"25,000","$8,508 ","$21,237 ","$1,065 "
+447,Packaging Corp. of America,Illinois,"15,100","$8,478 ","$12,479 ","$1,030 "
+462,Old Republic International,Illinois,"9,500","$8,084 ","$7,399 ",$686 
+468,Ingredion,Illinois,"11,700","$7,946 ","$6,711 ",$492 
+469,Fortune Brands Innovations,Illinois,"11,200","$7,923 ","$7,457 ",$687 
+477,Northern Trust,Illinois,"23,600","$7,752 ","$18,309 ","$1,336 "
+22,Elevance Health,Indiana,"102,300","$156,595 ","$109,098 ","$6,025 "
+142,Eli Lilly,Indiana,"39,000","$28,541 ","$326,351 ","$6,245 "
+146,Cummins,Indiana,"73,600","$28,074 ","$33,811 ","$2,151 "
+176,Steel Dynamics,Indiana,"12,060","$22,261 ","$19,286 ","$3,863 "
+238,Corteva,Indiana,"21,000","$17,455 ","$42,977 ","$1,147 "
+254,Thor Industries,Indiana,"32,000","$16,313 ","$4,262 ","$1,138 "
+284,Berry Global Group,Indiana,"46,000","$14,495 ","$7,151 ",$766 
+236,Principal Financial,Iowa,"19,300","$17,492 ","$18,068 ","$4,812 "
+316,Casey's General Stores,Iowa,"31,466","$12,953 ","$8,066 ",$340 
+364,Seaboard,Kansas,"12,614","$11,243 ","$4,376 ",$580 
+42,Humana,Kentucky,"67,100","$92,870 ","$60,719 ","$2,806 "
+237,Lumen Technologies,Louisiana,"29,000","$17,478 ","$2,654 ","($1,548)"
+302,Entergy,Louisiana,"11,707","$13,764 ","$22,851 ","$1,103 "
+60,Lockheed Martin,Maryland,"116,000","$65,984 ","$120,319 ","$5,732 "
+162,Constellation Energy,Maryland,"13,370","$24,440 ","$25,712 ",($160)
+192,Marriott International,Maryland,"140,000","$20,773 ","$51,287 ","$2,358 "
+52,General Electric,Massachusetts,"172,000","$76,555 ","$104,231 ",$225 
+86,Liberty Mutual Insurance Group,Massachusetts,"50,000","$49,956 ",,$414 
+87,TJX,Massachusetts,"329,000","$49,936 ","$90,315 ","$3,498 "
+97,Thermo Fisher Scientific,Massachusetts,"130,000","$44,915 ","$222,150 ","$6,950 "
+104,Massachusetts Mutual Life Insurance,Massachusetts,"10,662","$40,281 ",,"$1,485 "
+210,BJ's Wholesale Club,Massachusetts,"34,000","$19,315 ","$10,186 ",$513 
+211,Moderna,Massachusetts,"3,900","$19,263 ","$59,232 ","$8,362 "
+220,Global Partners,Massachusetts,"3,585","$18,878 ","$1,055 ",$362 
+296,Keurig Dr Pepper,Massachusetts,"28,000","$14,057 ","$49,620 ","$1,436 "
+305,State Street,Massachusetts,"42,226","$13,692 ","$26,074 ","$2,774 "
+323,Boston Scientific,Massachusetts,"45,000","$12,682 ","$71,910 ",$698 
+335,Eversource Energy,Massachusetts,"9,626","$12,289 ","$27,287 ","$1,405 "
+336,Wayfair,Massachusetts,"15,745","$12,218 ","$3,796 ","($1,331)"
+344,Analog Devices,Massachusetts,"24,450","$12,014 ","$99,764 ","$2,749 "
+373,American Tower,Massachusetts,"6,391","$10,711 ","$95,150 ","$1,766 "
+386,Biogen,Massachusetts,"8,725","$10,173 ","$40,171 ","$3,047 "
+427,Vertex Pharmaceuticals,Massachusetts,"4,800","$8,931 ","$81,002 ","$3,322 "
+19,Ford Motor,Michigan,"173,000","$158,057 ","$50,400 ","($1,981)"
+21,General Motors,Michigan,"167,000","$156,735 ","$51,155 ","$9,934 "
+75,Dow,Michigan,"37,800","$56,902 ","$38,812 ","$4,582 "
+147,Penske Automotive Group,Michigan,"26,816","$27,815 ","$9,795 ","$1,380 "
+189,Lear,Michigan,"168,700","$20,892 ","$8,248 ",$328 
+203,Whirlpool,Michigan,"61,000","$19,724 ","$7,197 ","($1,519)"
+212,DTE Energy,Michigan,"10,250","$19,228 ","$22,577 ","$1,083 "
+224,Stryker,Michigan,"51,000","$18,449 ","$108,228 ","$2,358 "
+262,BorgWarner,Michigan,"52,700","$15,801 ","$11,481 ",$944 
+270,Kellogg,Michigan,"30,000","$15,315 ","$22,945 ",$960 
+282,Jackson Financial,Michigan,"3,435","$14,551 ","$3,078 ","$5,697 "
+338,Ally Financial,Michigan,"11,600","$12,199 ","$7,668 ","$1,714 "
+362,Auto-Owners Insurance,Michigan,"6,733","$11,407 ",,($55)
+399,SpartanNash,Michigan,"14,000","$9,643 ",$870 ,$35 
+403,UFP Industries,Michigan,"15,500","$9,627 ","$4,964 ",$693 
+429,Autoliv,Michigan,"65,300","$8,842 ","$8,013 ",$423 
+436,Masco,Michigan,"19,000","$8,680 ","$11,207 ",$844 
+441,CMS Energy,Michigan,"8,817","$8,596 ","$17,902 ",$837 
+5,UnitedHealth Group,Minnesota,"400,000","$324,162 ","$440,854 ","$20,120 "
+33,Target,Minnesota,"440,000","$109,120 ","$76,250 ","$2,780 "
+90,CHS,Minnesota,"10,014","$47,792 ",,"$1,679 "
+94,Best Buy,Minnesota,"71,100","$46,298 ","$17,066 ","$1,419 "
+116,3M,Minnesota,"92,000","$34,229 ","$57,965 ","$5,777 "
+149,U.S. Bancorp,Minnesota,"76,646","$27,401 ","$55,221 ","$5,825 "
+160,C.H. Robinson Worldwide,Minnesota,"17,399","$24,697 ","$11,417 ",$941 
+213,Land O'Lakes,Minnesota,"9,000","$19,226 ",,$241 
+219,General Mills,Minnesota,"32,500","$18,993 ","$50,195 ","$2,707 "
+271,Xcel Energy,Minnesota,"11,982","$15,310 ","$37,082 ","$1,736 "
+289,Ameriprise Financial,Minnesota,"13,500","$14,347 ","$32,228 ","$2,559 "
+293,Ecolab,Minnesota,"47,000","$14,188 ","$47,121 ","$1,092 "
+330,Hormel Foods,Minnesota,"20,000","$12,459 ","$21,796 ","$1,000 "
+412,Thrivent Financial for Lutherans,Minnesota,"3,692","$9,347 ",,"$1,085 "
+424,Polaris,Minnesota,"16,200","$8,987 ","$6,304 ",$447 
+480,Ameren,Missouri,"9,244","$7,662 ","$22,675 ","$1,074 "
+25,Centene,Montana,"74,300","$144,547 ","$34,810 ","$1,202 "
+206,Emerson Electric,Montana,"85,500","$19,629 ","$49,792 ","$3,231 "
+257,Reinsurance Group of America,Montana,"3,800","$16,258 ","$8,876 ",$623 
+287,O'Reilly Automotive,Montana,"79,679","$14,410 ","$52,269 ","$2,173 "
+333,Jones Financial (Edward Jones),Montana,"52,000","$12,411 ",,"$1,404 "
+378,Graybar Electric,Montana,"9,400","$10,534 ",,$453 
+410,Olin,Montana,"7,780","$9,376 ","$7,263 ","$1,327 "
+7,Berkshire Hathaway,Nebraska,"383,000","$302,089 ","$675,657 ","($22,819)"
+159,Union Pacific,Nebraska,"33,179","$24,875 ","$123,146 ","$6,998 "
+307,Peter Kiewit Sons',Nebraska,"25,700","$13,663 ",,$710 
+328,Mutual of Omaha Insurance,Nebraska,"6,350","$12,531 ",,($177)
+315,MGM Resorts International,Nevada,"66,000","$13,128 ","$16,564 ","$1,473 "
+354,Caesars Entertainment,Nevada,"49,000","$11,647 ","$10,503 ",($899)
+40,Johnson & Johnson,New Jersey,"152,700","$94,943 ","$483,576 ","$17,941 "
+67,Prudential Financial,New Jersey,"39,583","$60,050 ","$30,363 ","($1,438)"
+69,Merck,New Jersey,"68,000","$59,283 ","$270,081 ","$14,519 "
+92,PBF Energy,New Jersey,"3,616","$46,830 ","$5,589 ","$2,877 "
+208,Cognizant Technology Solutions,New Jersey,"355,300","$19,428 ","$31,031 ","$2,290 "
+209,Becton Dickinson,New Jersey,"77,000","$19,408 ","$70,277 ","$1,779 "
+251,Automatic Data Processing,New Jersey,"60,000","$16,498 ","$92,247 ","$2,949 "
+346,Avis Budget Group,New Jersey,"21,500","$11,994 ","$7,689 ","$2,764 "
+391,Quest Diagnostics,New Jersey,"44,500","$9,883 ","$15,750 ",$946 
+392,Public Service Enterprise Group,New Jersey,"12,525","$9,800 ","$31,148 ","$1,031 "
+434,Burlington Stores,New Jersey,"38,018","$8,703 ","$13,123 ",$230 
+442,Campbell Soup,New Jersey,"14,700","$8,562 ","$16,465 ",$757 
+463,Zoetis,New Jersey,"13,800","$8,080 ","$77,053 ","$2,114 "
+472,Bed Bath & Beyond,New Jersey,"32,000","$7,868 ",$183 ,($560)
+23,JPMorgan Chase,New York,"293,723","$154,792 ","$383,549 ","$37,676 "
+26,Verizon Communications,New York,"117,100","$136,835 ","$163,333 ","$21,256 "
+36,Citigroup,New York,"238,104","$101,078 ","$91,270 ","$14,845 "
+38,Pfizer,New York,"83,000","$100,330 ","$230,292 ","$31,372 "
+46,PepsiCo,New York,"315,000","$86,392 ","$251,085 ","$8,910 "
+54,MetLife,New York,"45,000","$69,898 ","$44,867 ","$2,539 "
+55,Goldman Sachs Group,New York,"48,500","$68,711 ","$113,964 ","$11,261 "
+59,StoneX Group,New York,"3,615","$66,036 ","$2,138 ",$207 
+61,Morgan Stanley,New York,"82,427","$65,936 ","$147,674 ","$11,029 "
+65,International Business Machines,New York,"303,100","$60,530 ","$118,913 ","$1,639 "
+71,New York Life Insurance,New York,"15,050","$58,445 ",,"($1,127)"
+76,American International Group,New York,"26,200","$56,437 ","$36,948 ","$10,276 "
+77,American Express,New York,"77,300","$55,625 ","$122,734 ","$7,514 "
+95,Bristol-Myers Squibb,New York,"34,300","$46,159 ","$145,780 ","$6,327 "
+103,TIAA,New York,"16,070","$40,911 ",,$494 
+112,Travelers,New York,"32,175","$36,884 ","$39,783 ","$2,842 "
+118,Warner Bros. Discovery,New York,"37,500","$33,817 ","$36,778 ","($7,371)"
+134,Paramount Global,New York,"27,400","$31,331 ","$14,657 ","$1,104 "
+158,Macy's,New York,"94,570","$25,305 ","$4,747 ","$1,177 "
+177,Mastercard,New York,"29,900","$22,237 ","$346,418 ","$9,930 "
+193,Marsh & McLennan,New York,"85,000","$20,720 ","$82,371 ","$3,050 "
+201,Bank of New York Mellon,New York,"51,700","$19,991 ","$36,736 ","$2,573 "
+225,Kyndryl Holdings,New York,"90,000","$18,317 ","$3,358 ","($2,054)"
+228,Colgate-Palmolive,New York,"33,800","$17,967 ","$62,535 ","$1,785 "
+229,BlackRock,New York,"19,800","$17,873 ","$100,526 ","$5,178 "
+230,Estée Lauder,New York,"53,865","$17,737 ","$88,041 ","$2,390 "
+264,Consolidated Edison,New York,"14,319","$15,670 ","$33,967 ","$1,660 "
+281,Guardian Life Ins. Co. of America,New York,"8,025","$14,653 ",,$71 
+290,Omnicom Group,New York,"74,200","$14,289 ","$19,001 ","$1,317 "
+292,Corning,New York,"57,500","$14,189 ","$29,890 ","$1,316 "
+297,Loews,New York,"12,050","$14,044 ","$13,395 ","$1,012 "
+298,Equitable Holdings,New York,"10,250","$14,017 ","$9,186 ","$1,785 "
+300,Fox,New York,"10,600","$13,974 ","$17,551 ","$1,205 "
+325,Henry Schein,New York,"22,000","$12,647 ","$10,705 ",$538 
+332,International Flavors & Fragrances,New York,"24,600","$12,440 ","$23,456 ","($1,871)"
+339,Regeneron Pharmaceuticals,New York,"11,851","$12,173 ","$89,830 ","$4,338 "
+356,Apollo Global Management,New York,"4,258","$11,627 ","$36,042 ","($3,213)"
+358,Hess,New York,"1,623","$11,570 ","$40,520 ","$2,096 "
+366,S&P Global,New York,"39,950","$11,181 ","$113,066 ","$3,248 "
+371,Interpublic Group,New York,"58,400","$10,928 ","$14,341 ",$938 
+381,News Corp.,New York,"25,500","$10,385 ","$9,972 ",$623 
+397,Altice USA,New York,"11,000","$9,648 ","$1,560 ",$195 
+417,JetBlue Airways,New York,"18,785","$9,158 ","$2,383 ",($362)
+422,PVH,New York,"25,000","$9,024 ","$5,592 ",$200 
+430,Constellation Brands,New York,"10,000","$8,821 ","$41,688 ",($40)
+432,Foot Locker,New York,"31,040","$8,759 ","$3,708 ",$342 
+439,M&T Bank,New York,"22,509","$8,604 ","$20,093 ","$1,992 "
+444,Blackstone,New York,"4,695","$8,518 ","$62,048 ","$1,748 "
+475,ABM Industries,New York,"127,000","$7,807 ","$2,971 ",$230 
+496,KKR,New York,"4,150","$7,273 ","$45,225 ",($841)
+32,Bank of America,North Carolina,"216,823","$115,053 ","$228,780 ","$27,528 "
+39,Lowe's,North Carolina,"244,500","$97,059 ","$119,253 ","$6,437 "
+102,Nucor,North Carolina,"31,400","$41,513 ","$38,917 ","$7,607 "
+115,Honeywell International,North Carolina,"97,000","$35,466 ","$127,695 ","$4,966 "
+141,Duke Energy,North Carolina,"27,859","$28,784 ","$74,344 ","$2,550 "
+157,Truist Financial,North Carolina,"53,987","$25,356 ","$45,290 ","$6,260 "
+278,Laboratory Corp. of America,North Carolina,"75,200","$14,877 ","$20,304 ","$1,279 "
+286,IQVIA Holdings,North Carolina,"86,000","$14,410 ","$37,022 ","$1,091 "
+299,Sonic Automotive,North Carolina,"10,300","$14,001 ","$1,930 ",$89 
+368,Advance Auto Parts,North Carolina,"53,500","$11,155 ","$7,208 ",$502 
+415,CommScope Holding,North Carolina,"30,000","$9,228 ","$1,336 ","($1,287)"
+448,Brighthouse Financial,North Carolina,"1,500","$8,473 ","$2,986 ",$5 
+493,Albemarle,North Carolina,"7,400","$7,320 ","$25,928 ","$2,690 "
+14,Cardinal Health,Ohio,"46,035","$181,364 ","$19,452 ",($933)
+16,Marathon Petroleum,Ohio,"17,800","$180,012 ","$59,544 ","$14,516 "
+24,Kroger,Ohio,"430,000","$148,258 ","$35,421 ","$2,244 "
+51,Procter & Gamble,Ohio,"106,000","$80,187 ","$350,781 ","$14,742 "
+83,Nationwide,Ohio,"24,791","$51,450 ",,$988 
+88,Progressive,Ohio,"55,063","$49,611 ","$83,743 ",$722 
+170,Cleveland-Cliffs,Ohio,"27,000","$22,989 ","$9,436 ","$1,335 "
+178,Sherwin-Williams,Ohio,"64,366","$22,149 ","$58,090 ","$2,020 "
+191,Goodyear Tire & Rubber,Ohio,"74,000","$20,805 ","$3,122 ",$202 
+205,American Electric Power,Ohio,"16,974","$19,640 ","$46,806 ","$2,307 "
+239,Andersons,Ohio,"2,244","$17,351 ","$1,396 ",$131 
+261,Parker-Hannifin,Ohio,"55,090","$15,862 ","$43,112 ","$1,316 "
+314,Western & Southern Financial Group,Ohio,"2,594","$13,156 ",,$309 
+343,FirstEnergy,Ohio,"12,335","$12,053 ","$22,924 ",$406 
+372,TravelCenters of America,Ohio,"17,195","$10,845 ","$1,306 ",$164 
+387,Dana,Ohio,"41,800","$10,156 ","$2,172 ",($242)
+395,Owens Corning,Ohio,"19,000","$9,761 ","$8,697 ","$1,241 "
+411,Fifth Third Bancorp,Ohio,"19,319","$9,353 ","$18,143 ","$2,446 "
+421,Avery Dennison,Ohio,"36,000","$9,039 ","$14,513 ",$757 
+459,KeyCorp,Ohio,"17,660","$8,130 ","$11,579 ","$1,917 "
+465,J.M. Smucker,Ohio,"6,700","$7,999 ","$16,781 ",$632 
+466,Huntington Bancshares,Ohio,"19,920","$7,950 ","$16,236 ","$2,238 "
+473,Cintas,Ohio,"43,000","$7,855 ","$47,042 ","$1,236 "
+482,Bath & Body Works,Ohio,"33,000","$7,560 ","$8,368 ",$800 
+173,Oneok,Oklahoma,"2,966","$22,387 ","$28,416 ","$1,722 "
+216,Devon Energy,Oklahoma,"1,800","$19,169 ","$33,099 ","$6,015 "
+350,Chesapeake Energy,Oklahoma,"1,200","$11,743 ","$10,244 ","$4,936 "
+370,Williams,Oklahoma,"5,043","$10,965 ","$36,394 ","$2,049 "
+407,Continental Resources,Oklahoma,"1,404","$9,474 ",,"$4,025 "
+467,NGL Energy Partners,Oklahoma,842,"$7,948 ",$381 ,($185)
+93,Nike,Oregon,"79,100","$46,710 ","$190,161 ","$6,046 "
+145,Lithia Motors,Oregon,"21,875","$28,188 ","$6,337 ","$1,251 "
+11,AmerisourceBergen,Pennsylvania,"41,500","$238,587 ","$32,384 ","$1,699 "
+29,Comcast,Pennsylvania,"186,000","$121,427 ","$159,831 ","$5,370 "
+161,Rite Aid,Pennsylvania,"53,000","$24,568 ",$127 ,($539)
+168,PNC Financial Services Group,Pennsylvania,"60,720","$23,542 ","$50,800 ","$6,041 "
+181,WESCO International,Pennsylvania,"20,000","$21,420 ","$7,897 ",$861 
+186,United States Steel,Pennsylvania,"22,740","$21,065 ","$5,930 ","$2,524 "
+222,Lincoln National,Pennsylvania,"11,316","$18,766 ","$3,802 ","($2,241)"
+232,PPG Industries,Pennsylvania,"52,000","$17,652 ","$31,439 ","$1,026 "
+253,Aramark,Pennsylvania,"273,875","$16,327 ","$9,326 ",$195 
+256,Viatris,Pennsylvania,"37,000","$16,263 ","$11,513 ","$2,079 "
+311,Universal Health Services,Pennsylvania,"82,500","$13,399 ","$8,982 ",$676 
+322,Air Products & Chemicals,Pennsylvania,"20,805","$12,699 ","$63,784 ","$2,256 "
+331,Alcoa,Pennsylvania,"13,100","$12,451 ","$7,591 ",($123)
+334,Dick's Sporting Goods,Pennsylvania,"35,800","$12,368 ","$12,148 ","$1,043 "
+380,Hershey,Pennsylvania,"18,970","$10,419 ","$51,909 ","$1,645 "
+382,Toll Brothers,Pennsylvania,"5,200","$10,276 ","$6,647 ","$1,287 "
+388,UGI,Pennsylvania,"10,000","$10,106 ","$7,284 ","$1,073 "
+414,Erie Insurance Group,Pennsylvania,"5,997","$9,296 ",,($577)
+426,Arconic,Pennsylvania,"11,550","$8,961 ","$2,607 ",($182)
+453,Westinghouse Air Brake Technologies,Pennsylvania,"27,000","$8,362 ","$18,226 ",$633 
+470,PPL,Pennsylvania,"6,527","$7,902 ","$20,472 ",$756 
+485,Avantor,Pennsylvania,"14,500","$7,512 ","$14,271 ",$687 
+487,EQT,Pennsylvania,744,"$7,498 ","$11,499 ","$1,771 "
+6,CVS Health,Rhose Island,"259,500","$322,467 ","$95,422 ","$4,149 "
+139,United Natural Foods,Rhose Island,"30,300","$28,928 ","$1,565 ",$248 
+318,Textron,Rhose Island,"34,000","$12,869 ","$14,385 ",$861 
+419,Citizens Financial Group,Rhose Island,"18,889","$9,069 ","$14,709 ","$2,073 "
+498,Sonoco Products,South Carolina,"22,000","$7,251 ","$5,975 ",$466 
+41,FedEx,Tennessee,"464,400","$93,512 ","$57,431 ","$3,826 "
+66,HCA Healthcare,Tennessee,"250,500","$60,233 ","$73,107 ","$5,643 "
+108,Dollar General,Tennessee,"170,000","$37,845 ","$46,114 ","$2,416 "
+184,International Paper,Tennessee,"39,000","$21,161 ","$12,598 ","$1,504 "
+198,Delek US Holdings,Tennessee,"3,746","$20,246 ","$1,538 ",$257 
+258,AutoZone,Tennessee,"90,720","$16,252 ","$45,224 ","$2,430 "
+291,Tractor Supply,Tennessee,"36,500","$14,205 ","$25,830 ","$1,089 "
+337,Community Health Systems,Tennessee,"58,500","$12,211 ",$670 ,$46 
+347,Unum Group,Tennessee,"10,801","$11,991 ","$7,805 ","$1,314 "
+377,Eastman Chemical,Tennessee,"14,500","$10,580 ","$10,048 ",$793 
+3,Exxon Mobil,Texas,"62,000","$413,680 ","$446,424 ","$55,740 "
+9,McKesson,Texas,"66,500","$263,966 ","$48,757 ","$1,114 "
+17,Phillips 66,Texas,"13,000","$175,702 ","$46,727 ","$11,024 "
+18,Valero Energy,Texas,"9,743","$171,189 ","$51,351 ","$11,528 "
+30,AT&T,Texas,"160,700","$120,741 ","$137,250 ","($8,524)"
+34,Dell Technologies,Texas,"133,000","$102,301 ","$29,402 ","$2,442 "
+43,Energy Transfer,Texas,"12,565","$89,876 ","$38,590 ","$4,756 "
+49,ConocoPhillips,Texas,"9,500","$82,156 ","$120,777 ","$18,680 "
+50,Tesla,Texas,"127,855","$81,462 ","$656,425 ","$12,556 "
+56,Sysco,Texas,"70,510","$68,636 ","$39,202 ","$1,359 "
+68,Caterpillar,Texas,"109,100","$59,427 ","$118,161 ","$6,705 "
+72,Enterprise Products Partners,Texas,"7,300","$58,186 ","$56,224 ","$5,490 "
+74,Plains GP Holdings,Texas,"4,100","$57,342 ","$2,551 ",$168 
+89,American Airlines Group,Texas,"129,700","$48,971 ","$9,629 ",$127 
+101,Oracle,Texas,"143,000","$42,440 ","$250,866 ","$6,717 "
+107,HF Sinclair,Texas,"5,223","$38,205 ","$9,492 ","$2,923 "
+110,Occidental Petroleum,Texas,"11,973","$37,095 ","$56,069 ","$13,304 "
+114,United Services Automobile Assn.,Texas,"36,820","$36,297 ",,"($1,296)"
+120,D.R. Horton,Texas,"13,237","$33,480 ","$33,546 ","$5,858 "
+122,Cheniere Energy,Texas,"1,551","$33,428 ","$38,408 ","$1,428 "
+130,NRG Energy,Texas,"6,603","$31,543 ","$7,965 ","$1,221 "
+135,CBRE Group,Texas,"115,000","$30,828 ","$22,563 ","$1,407 "
+143,Hewlett Packard Enterprise,Texas,"60,200","$28,496 ","$20,643 ",$868 
+156,EOG Resources,Texas,"2,850","$25,702 ","$67,371 ","$7,759 "
+164,Pioneer Natural Resources,Texas,"2,076","$24,294 ","$47,997 ","$7,845 "
+165,Southwest Airlines,Texas,"66,656","$23,814 ","$19,338 ",$539 
+172,Builders FirstSource,Texas,"29,000","$22,726 ","$12,253 ","$2,749 "
+175,Charles Schwab,Texas,"35,300","$22,307 ","$95,264 ","$7,183 "
+185,Baker Hughes,Texas,"55,000","$21,156 ","$29,386 ",($601)
+188,Targa Resources,Texas,"2,850","$20,930 ","$16,507 ","$1,196 "
+197,Halliburton,Texas,"45,000","$20,297 ","$28,605 ","$1,572 "
+199,Kimberly-Clark,Texas,"44,000","$20,175 ","$45,293 ","$1,934 "
+200,Texas Instruments,Texas,"33,000","$20,028 ","$168,775 ","$8,749 "
+204,Waste Management,Texas,"49,500","$19,698 ","$66,372 ","$2,238 "
+214,Kinder Morgan,Texas,"10,525","$19,200 ","$39,363 ","$2,548 "
+215,Tenet Healthcare,Texas,"89,088","$19,174 ","$6,077 ",$411 
+244,Quanta Services,Texas,"47,300","$17,074 ","$23,996 ",$491 
+252,Group 1 Automotive,Texas,"15,491","$16,412 ","$3,194 ",$752 
+263,Westlake,Texas,"15,920","$15,794 ","$14,812 ","$2,247 "
+275,Southwestern Energy,Texas,"1,118","$15,002 ","$5,506 ","$1,849 "
+277,Jacobs Solutions,Texas,"58,350","$14,923 ","$14,890 ",$644 
+303,Fluor,Texas,"39,576","$13,744 ","$4,392 ",$145 
+304,Vistra,Texas,"4,910","$13,728 ","$9,155 ","($1,227)"
+310,AECOM,Texas,"50,000","$13,496 ","$11,716 ",$311 
+341,APA,Texas,"2,273","$12,132 ","$11,213 ","$3,674 "
+396,Celanese,Texas,"13,263","$9,673 ","$12,068 ","$1,894 "
+400,Diamondback Energy,Texas,972,"$9,643 ","$24,816 ","$4,386 "
+405,Yum China Holdings,Texas,"275,500","$9,569 ","$26,517 ",$442 
+406,EnLink Midstream,Texas,"1,132","$9,542 ","$5,102 ",$361 
+413,CenterPoint Energy,Texas,"8,986","$9,321 ","$18,589 ","$1,057 "
+420,Coterra Energy,Texas,"1,225","$9,051 ","$18,786 ","$4,065 "
+428,Commercial Metals,Texas,"12,483","$8,914 ","$5,727 ","$1,217 "
+433,Huntsman,Texas,"7,000","$8,715 ","$5,025 ",$460 
+464,Marathon Oil,Texas,"1,570","$8,036 ","$15,087 ","$3,612 "
+492,Par Pacific Holdings,Texas,"1,397","$7,322 ","$1,773 ",$364 
+45,Freddie Mac,Virginia,"7,819","$86,717 ",$266 ,"$9,327 "
+57,Raytheon Technologies,Virginia,"182,000","$67,074 ","$143,292 ","$5,197 "
+58,Boeing,Virginia,"156,000","$66,608 ","$127,283 ","($4,935)"
+91,Performance Food Group,Virginia,"34,825","$47,194 ","$9,422 ",$113 
+105,General Dynamics,Virginia,"106,500","$39,407 ","$62,692 ","$3,390 "
+106,Capital One Financial,Virginia,"55,943","$38,373 ","$36,776 ","$7,360 "
+113,Northrop Grumman,Virginia,"95,000","$36,602 ","$70,203 ","$4,896 "
+124,CarMax,Virginia,"32,647","$33,197 ","$10,158 ","$1,151 "
+144,Dollar Tree,Virginia,"136,287","$28,332 ","$31,757 ","$1,615 "
+194,Altria Group,Virginia,"6,300","$20,688 ","$79,672 ","$5,764 "
+242,Dominion Energy,Virginia,"17,200","$17,174 ","$46,699 ",$994 
+255,DXC Technology,Virginia,"130,000","$16,265 ","$5,820 ",$718 
+288,Leidos Holdings,Virginia,"45,000","$14,396 ","$12,630 ",$685 
+327,AES,Virginia,"9,100","$12,617 ","$16,110 ",($546)
+352,Markel,Virginia,"20,900","$11,675 ","$17,094 ",($214)
+375,Huntington Ingalls Industries,Virginia,"43,000","$10,676 ","$8,265 ",$579 
+376,NVR,Virginia,"6,550","$10,580 ","$18,096 ","$1,726 "
+390,Owens & Minor,Virginia,"22,500","$9,956 ","$1,109 ",$22 
+431,Hilton Worldwide Holdings,Virginia,"159,000","$8,773 ","$37,535 ","$1,255 "
+449,Beacon Roofing Supply,Virginia,"7,478","$8,430 ","$3,781 ",$458 
+452,Booz Allen Hamilton Holding,Virginia,"29,300","$8,364 ","$12,261 ",$467 
+460,ARKO,Virginia,"12,223","$8,128 ","$1,020 ",$72 
+479,Science Applications International,Virginia,"25,000","$7,704 ","$5,871 ",$300 
+486,Genworth Financial,Virginia,"2,500","$7,507 ","$2,477 ",$609 
+2,Amazon.com,Washington,"1,541,000","$513,983 ","$1,058,440 ","($2,722)"
+12,Costco Wholesale,Washington,"304,000","$226,954 ","$220,354 ","$5,844 "
+13,Microsoft,Washington,"221,000","$198,270 ","$2,146,049 ","$72,738 "
+125,Starbucks,Washington,"402,000","$32,250 ","$119,677 ","$3,282 "
+140,Paccar,Washington,"31,100","$28,820 ","$38,251 ","$3,012 "
+195,Coupang,Washington,"63,000","$20,583 ","$28,388 ",($92)
+245,Expeditors International of Washington,Washington,"20,302","$17,071 ","$17,009 ","$1,357 "
+267,Nordstrom,Washington,"60,000","$15,530 ","$2,606 ",$245 
+353,Expedia Group,Washington,"16,500","$11,667 ","$14,879 ",$352 
+385,Weyerhaeuser,Washington,"9,264","$10,184 ","$22,082 ","$1,880 "
+398,Alaska Air Group,Washington,"24,196","$9,646 ","$5,348 ",$58 
+461,Lululemon athletica,Washington,"34,000","$8,111 ","$46,312 ",$855 
+111,Northwestern Mutual,Wisconsin,"8,323","$36,921 ",,$912 
+202,ManpowerGroup,Wisconsin,"30,900","$19,828 ","$4,191 ",$374 
+226,Kohl's,Wisconsin,"66,500","$18,098 ","$2,607 ",($19)
+230,Fiserv,Wisconsin,"41,000","$17,737 ","$70,997 ","$2,530 "
+301,American Family Insurance Group,Wisconsin,"12,990","$13,814 ",,"($1,904)"
+404,WEC Energy Group,Wisconsin,"7,022","$9,597 ","$29,900 ","$1,408 "
+455,Oshkosh,Wisconsin,"15,000","$8,282 ","$5,445 ",$174 
+476,Rockwell Automation,Wisconsin,"26,000","$7,760 ","$33,683 ",$932 

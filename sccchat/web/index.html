@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Spokane Cyber Cup Chat</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+            }
+            .hidden {
+                display: none;
+            }
+            #login-section {
+                text-align: center;
+                margin-top: 100px;
+            }
+            #chat-section {
+                display: flex;
+                flex-direction: column;
+                height: 90vh;
+            }
+            #messages {
+                flex: 1;
+                overflow-y: auto;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                padding: 10px;
+                margin-bottom: 10px;
+            }
+            .message {
+                margin-bottom: 10px;
+                padding: 8px;
+                border-radius: 4px;
+            }
+            .message .sender {
+                font-weight: bold;
+                margin-bottom: 2px;
+            }
+            .message .content {
+                word-wrap: break-word;
+            }
+            .message .timestamp {
+                font-size: 0.8em;
+                color: #666;
+            }
+            .user-message {
+                background-color: #e3f2fd;
+                margin-left: 20px;
+            }
+            .other-message {
+                background-color: #f5f5f5;
+                margin-right: 20px;
+            }
+            .bot-message {
+                background-color: #fff3e0;
+                margin-right: 20px;
+            }
+            #message-form {
+                display: flex;
+            }
+            #message-input {
+                flex: 1;
+                padding: 8px;
+                margin-right: 10px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            button {
+                padding: 8px 16px;
+                background-color: #4caf50;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #45a049;
+            }
+            .status-bar {
+                margin-bottom: 10px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .connection-status {
+                color: #666;
+                font-size: 0.9em;
+            }
+            .connection-status.connected {
+                color: #4caf50;
+            }
+            .connection-status.disconnected {
+                color: #f44336;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="login-section">
+            <h1>Spokane Cyber Cup Chat</h1>
+            <form id="login-form" onsubmit="handleLogin(); return false;">
+                <input
+                    type="text"
+                    id="username-input"
+                    placeholder="Enter your username"
+                    required
+                />
+                <button type="submit" id="login-button">Login</button>
+            </form>
+            <p id="login-error" style="color: red"></p>
+        </div>
+
+        <div id="chat-section" class="hidden">
+            <div class="status-bar">
+                <div>
+                    <span id="username-display"></span>
+                    <span id="connection-id"></span>
+                </div>
+                <div
+                    id="connection-status"
+                    class="connection-status disconnected"
+                >
+                    Disconnected
+                </div>
+            </div>
+            <div id="messages"></div>
+            <form id="message-form">
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Type your message..."
+                    required
+                />
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <script>
+            // DOM Elements
+            const loginSection = document.getElementById("login-section");
+            const chatSection = document.getElementById("chat-section");
+            const usernameInput = document.getElementById("username-input");
+            const loginButton = document.getElementById("login-button");
+            const loginError = document.getElementById("login-error");
+            const usernameDisplay = document.getElementById("username-display");
+            const connectionIdDisplay =
+                document.getElementById("connection-id");
+            const connectionStatus =
+                document.getElementById("connection-status");
+            const messagesContainer = document.getElementById("messages");
+            const messageForm = document.getElementById("message-form");
+            const messageInput = document.getElementById("message-input");
+
+            // State variables
+            let username = "";
+            let token = "";
+            let connectionId = "";
+            let websocket = null;
+            let authenticated = false;
+
+            // Server configuration
+            const API_URL = "/api";
+            const WS_URL = "/api/ws";
+
+            // Event listeners
+            loginButton.addEventListener("click", handleLogin);
+            messageForm.addEventListener("submit", handleSendMessage);
+
+            // Functions
+            async function handleLogin() {
+                username = usernameInput.value.trim();
+                if (!username) {
+                    loginError.textContent = "Username cannot be empty";
+                    return;
+                }
+
+                try {
+                    const response = await fetch(`${API_URL}/login`, {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json",
+                        },
+                        body: JSON.stringify({ username }),
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(
+                            `Login failed: ${response.status} ${response.statusText}: ${await response.text()}`,
+                        );
+                    }
+
+                    const data = await response.json();
+                    token = data.Token;
+
+                    // Switch to chat view
+                    loginSection.classList.add("hidden");
+                    chatSection.classList.remove("hidden");
+                    usernameDisplay.textContent = `Logged in as: ${username}`;
+
+                    // Connect to websocket
+                    connectWebsocket();
+                } catch (error) {
+                    loginError.textContent =
+                        error.message || "Failed to login. Please try again.";
+                    console.error("Login error:", error);
+                }
+            }
+
+            function connectWebsocket() {
+                try {
+                    // Connect to WebSocket without token in URL
+                    websocket = new WebSocket(WS_URL);
+
+                    websocket.onopen = handleWebsocketOpen;
+                    websocket.onclose = handleWebsocketClose;
+                    websocket.onerror = handleWebsocketError;
+                    websocket.onmessage = handleWebsocketMessage;
+                } catch (error) {
+                    console.error("Websocket connection error:", error);
+                    updateConnectionStatus("disconnected");
+                }
+            }
+
+            function handleWebsocketOpen(event) {
+                console.log("Connected to server, sending authentication");
+                updateConnectionStatus("connecting");
+
+                // Send ClientHello with token
+                const clientHello = {
+                    token: token,
+                };
+                websocket.send(JSON.stringify(clientHello));
+            }
+
+            function handleWebsocketClose(event) {
+                console.log(
+                    "Disconnected from server:",
+                    event.code,
+                    event.reason,
+                );
+                updateConnectionStatus("disconnected");
+                authenticated = false;
+
+                // Try to reconnect after a delay if not a clean close
+                if (event.code !== 1000) {
+                    setTimeout(connectWebsocket, 3000);
+                }
+            }
+
+            function handleWebsocketError(error) {
+                console.error("Websocket error:", error);
+                updateConnectionStatus("disconnected");
+                authenticated = false;
+            }
+
+            function handleWebsocketMessage(event) {
+                const data = JSON.parse(event.data);
+
+                // Handle server hello message (initial connection)
+                if (data.Username && data.ConnectionID) {
+                    connectionId = data.ConnectionID;
+                    connectionIdDisplay.textContent = ` (ID: ${connectionId})`;
+                    updateConnectionStatus("connected");
+                    authenticated = true;
+                    addSystemMessage(`Connected with ID: ${connectionId}`);
+                    return;
+                }
+
+                // Handle error messages
+                if (data.error) {
+                    addSystemMessage(`Error: ${data.error}`);
+                    if (
+                        data.error.includes("authentication") ||
+                        data.error.includes("unauthorized")
+                    ) {
+                        updateConnectionStatus("disconnected");
+                        authenticated = false;
+                    }
+                    return;
+                }
+
+                // Handle regular chat messages
+                if (data.Sender && data.Content) {
+                    addChatMessage({
+                        sender: data.Sender,
+                        content: data.Content,
+                        timestamp: data.Timestamp,
+                    });
+                }
+            }
+
+            function handleSendMessage(event) {
+                event.preventDefault();
+
+                const content = messageInput.value.trim();
+                if (
+                    !content ||
+                    !websocket ||
+                    websocket.readyState !== WebSocket.OPEN ||
+                    !authenticated
+                ) {
+                    return;
+                }
+
+                const message = {
+                    Username: username,
+                    Content: content,
+                };
+
+                websocket.send(JSON.stringify(message));
+                messageInput.value = "";
+
+                // Display the user's message immediately in the UI
+                const now = new Date().toISOString();
+                addChatMessage({
+                    sender: username,
+                    content: content,
+                    timestamp: now,
+                });
+            }
+
+            function addChatMessage(message) {
+                const messageElement = document.createElement("div");
+                messageElement.className = "message";
+
+                // Determine message type for styling
+                if (message.sender === "eliza") {
+                    messageElement.classList.add("bot-message");
+                } else if (message.sender === username) {
+                    messageElement.classList.add("user-message");
+                } else {
+                    messageElement.classList.add("other-message");
+                }
+
+                // Create message content
+                const senderElement = document.createElement("div");
+                senderElement.className = "sender";
+                senderElement.textContent = message.sender;
+
+                const contentElement = document.createElement("div");
+                contentElement.className = "content";
+                contentElement.textContent = message.content;
+
+                const timestampElement = document.createElement("div");
+                timestampElement.className = "timestamp";
+                timestampElement.textContent = formatTimestamp(
+                    message.timestamp,
+                );
+
+                // Assemble message
+                messageElement.appendChild(senderElement);
+                messageElement.appendChild(contentElement);
+                messageElement.appendChild(timestampElement);
+
+                // Add to messages container
+                messagesContainer.appendChild(messageElement);
+
+                // Scroll to bottom
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            }
+
+            function addSystemMessage(text) {
+                const now = new Date().toISOString();
+                addChatMessage({
+                    sender: "system",
+                    content: text,
+                    timestamp: now,
+                });
+            }
+
+            function updateConnectionStatus(status) {
+                connectionStatus.className = "connection-status " + status;
+                if (status === "connecting") {
+                    connectionStatus.textContent = "Authenticating...";
+                } else {
+                    connectionStatus.textContent =
+                        status.charAt(0).toUpperCase() + status.slice(1);
+                }
+            }
+
+            function formatTimestamp(timestamp) {
+                if (!timestamp) return "";
+
+                const date = new Date(timestamp);
+                return date.toLocaleTimeString([], {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                });
+            }
+
+            // Initial focus
+            usernameInput.focus();
+        </script>
+    </body>
+</html>

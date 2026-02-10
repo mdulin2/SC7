@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block heading %}
+<h1>Welcome to the Store</h1>
+{% endblock %}
+
+{% block content %}
+<div class="space"></div>
+<div id="productsIndex" class="grid" hx-boost="true">
+  {% for product in products %}
+    {% if not product.hidden %}
+      <div class="s12 m6 l3">
+        <a href="/products/{{ product.id }}">
+          <article class="inverse-primary">
+            <div class="image small">
+              <img class="responsive" src="/static/img/products/{{ product.id }}.png" alt="Product Image">
+            </div>
+            <div class="padding">
+              <h5>{{ product.name }}</h5>
+              <p>{{ product.description }}</p>
+            </div>
+          </article>
+        </a>
+      </div>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endblock %}

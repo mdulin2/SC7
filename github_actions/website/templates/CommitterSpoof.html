@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/style.css">
+    <title>Committer Spoof</title>
+</head>
+ 
+<body>
+<h1>Committer Spoof</h1>
+<p>
+  The infrastructure for this challenge is as follows: 
+  <ol>
+    <li>
+      Each GitHub Action challenge is <i>unique</i> to a user. To create an instance, click the button below and provide your GitHub username. If you don't have an account, please go create one.
+    </li>
+    <li>
+      You accept the <i>invite</i> to the repository.
+    </li>
+
+    <li>
+      You interact with the challenge in the intended way!
+    </li>
+  </ol>
+</p>
+<p>
+  Have you ever noticed that the commit history of a repository is not always accurate? This is because the email and username used are NOT verified! 
+</p>
+
+<p>
+  Create an instance of the GitHub repo below by providing your GitHub username. Then, fork the repository and create a pull request with an email ending in <code>@amazon.com</code>. If all of this is done then the flag will magically appear within the README of the repo.
+</p>
+
+{% if repo_name != None and repo_name != "" %}
+<p>
+  Repo Name: <a href="https://github.com/{{owner}}/{{repo_name}}">{{repo_name}}</a></br>
+  Owner: {{owner}}</br>
+  Accept invite by clicking <a href="https://github.com/{{owner}}/{{repo_name}}">here</a>.
+</p>
+{% endif %}
+
+<form method="post">
+  <label>
+    Username:
+  </label>
+  <input type="input" name="username" required >
+  <br/>
+  <input type="submit" name="create" value="Creat First PR Instance" >
+</form>
+
+{% if error != None and error != "" %}
+<p>
+  Error has occured: {{error}}
+</p>
+{% endif %}
+
+</body>
+</html

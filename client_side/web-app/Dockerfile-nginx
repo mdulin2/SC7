@@ -1,0 +1,8 @@
+FROM nginx:latest
+
+ENV SUBMIT_URL=localhost:5001
+
+COPY . /usr/share/nginx/html
+RUN sed -i "s/REPLACE_TEXT/${SUBMIT_URL}/g" /usr/share/nginx/html/chal2.html
+RUN sed -i "s/REPLACE_TEXT/${SUBMIT_URL}/g" /usr/share/nginx/html/chal3.html
+COPY nginx.conf /etc/nginx/conf.d/default.conf

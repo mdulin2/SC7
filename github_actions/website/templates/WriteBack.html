@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <link rel="stylesheet" href="static/style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/style.css">
+    <title>Bad Build</title>
+</head>
+ 
+<body>
+<h1>Bad Build</h1>
+<p>
+  The infrastructure for this challenge is as follows: 
+  <ol>
+    <li>
+      Each GitHub Action challenge is <i>unique</i> to a user. To create an instance, click the button below and provide your GitHub username. If you don't have an account, please go create one.
+    </li>
+    <li>
+      You accept the <i>invite</i> to the repository.
+    </li>
+
+    <li>
+      You interact with the challenge in the intended way!
+    </li>
+  </ol>
+</p>
+
+<p>
+  To trigger the GitHub Action, create a GitHub Issue with the title <code>[build]</code> inside of it. 
+</p>
+
+<p>
+  GitHub Actions are sometimes vulnerable to <a href="https://securitylab.github.com/resources/github-actions-untrusted-input/">command injection</a> attacks via user controlled data. In the previous challenge, you exploited this vulnerability by creating the comment to output the flag. This time, it's not enough to leak the flag...
+</p>
+<p>
+  The <i>completion</i> of the challenge that will output the flag is if only and if the file <code>pwn.txt</code> is created within the <code>main</code> branch of the repository. To do this, abuse the privileges of the permissions of the user running the workflow to write back to the main branch of the repository. If done correctly, the flag will be added to the README.md. 
+</p>
+
+<p>
+  To do this challenge, you're going to need to use the <a href="https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/monitoring-workflows/viewing-workflow-run-history">GitHub Actions Dashboard</a> to view running and previous jobs. 
+</p>
+
+{% if repo_name != None and repo_name != "" %}
+<p>
+  Repo Name: <a href="https://github.com/{{owner}}/{{repo_name}}">{{repo_name}}</a></br>
+  Owner: {{owner}}</br>
+  Accept invite by clicking <a href="https://github.com/{{owner}}/{{repo_name}}">here</a>.
+</p>
+{% endif %}
+
+<form method="post">
+  <label>
+    Username:
+  </label>
+  <input type="input" name="username" required >
+  <br/>
+  <input type="submit" name="create" value="Creat First PR Instance" >
+</form>
+
+{% if error != None and error != "" %}
+<p>
+  Error has occured: {{error}}
+</p>
+{% endif %}
+
+</body>
+</html

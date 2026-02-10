@@ -1,0 +1,73 @@
+{% extends 'index.html' %}
+{% block content %}
+    <div class="container">
+        <div class="row">
+            <div class="col-md-10 offset-md-1">
+                <a class="float-right" href="/test" hx-boost="true">Phish Tester</a>
+            </div>
+        </div>
+        <div class="phishing-explanation">
+            <h2>What is a Phishing Email?</h2>
+            
+            <p>A phishing email is a deceptive message designed to look like it's from a trusted source (like your bank, a social media platform, or a company you do business with). The goal is to trick you into taking actions that benefit the attacker, such as:</p>
+            
+            <ul>
+              <li>Clicking on malicious links</li>
+              <li>Downloading harmful attachments</li>
+              <li>Providing sensitive personal information</li>
+              <li>Entering login credentials on fake websites</li>
+            </ul>
+            
+            <h3>How to Recognize Phishing Emails</h3>
+            
+            <p>Phishing emails often contain:</p>
+            <ul>
+              <li>Urgent requests requiring immediate action</li>
+              <li>Suspicious links that don't match the supposed sender</li>
+              <li>Poor grammar or spelling errors</li>
+              <li>Generic greetings instead of your name</li>
+              <li>Requests for sensitive information</li>
+            </ul>
+            
+            <h3>The Harm Caused by Phishing</h3>
+            
+            <p>Phishing attacks can lead to serious consequences:</p>
+            
+            <div class="harm-list">
+              <div class="harm-item">
+                <h4>Identity Theft</h4>
+                <p>Attackers can use your personal information to open accounts, take out loans, or make purchases in your name.</p>
+              </div>
+              
+              <div class="harm-item">
+                <h4>Financial Loss</h4>
+                <p>Direct theft from bank accounts, fraudulent credit card charges, or cryptocurrency theft can cause significant financial damage.</p>
+              </div>
+              
+              <div class="harm-item">
+                <h4>Account Compromise</h4>
+                <p>Once attackers have your login credentials, they can access your email, social media, or other accounts to spread malware, scam your contacts, or steal more information.</p>
+              </div>
+              
+              <div class="harm-item">
+                <h4>Malware Installation</h4>
+                <p>Clicking links or opening attachments can install ransomware, keyloggers, or other malicious software on your device.</p>
+              </div>
+              
+              <div class="harm-item">
+                <h4>Corporate Data Breaches</h4>
+                <p>In business settings, a single successful phishing attack can compromise an entire organization's network, leading to data breaches affecting thousands or millions of people.</p>
+              </div>
+            </div>
+            
+            <h3>Protecting Yourself</h3>
+            
+            <p>Stay safe by verifying sender addresses, hovering over links before clicking, being suspicious of unexpected attachments, and contacting organizations directly through official channels if you're unsure about an email's legitimacy.</p>
+
+            <p>
+                Let's learn how to spot a phishing email, together! Click the link above to go to next page.
+            </p>
+          </div>
+        </div>
+    </div>
+{% endblock %}

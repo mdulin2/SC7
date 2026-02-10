@@ -1,0 +1,7 @@
+{% include '_chat_history.html' %}
+
+<div id="chatMessageField" class="field" hx-swap-oob="true">
+  <input name="message" placeholder="Type a message...">
+  <i>send</i>
+  <input type="hidden" name="chatHistory" value="{{- chat_history -}}">
+</div>

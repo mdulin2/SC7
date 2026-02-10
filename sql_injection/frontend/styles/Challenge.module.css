@@ -1,0 +1,380 @@
+.container {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.nav {
+  margin-bottom: 2rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.main h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.infoBox {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.infoBox h3 {
+  margin-top: 0;
+  color: #667eea;
+}
+
+.hint {
+  background: #f0f8ff;
+  padding: 0.5rem;
+  border-left: 4px solid #667eea;
+  margin: 1rem 0;
+}
+
+.difficulty {
+  font-weight: bold;
+  color: #764ba2;
+}
+
+.challengeBox {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.challengeBox h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.form {
+  margin: 1.5rem 0;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.button:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.success {
+  background: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+
+.success h3 {
+  color: #155724;
+  margin-top: 0;
+}
+
+.error {
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+
+.error h3 {
+  color: #721c24;
+  margin-top: 0;
+}
+
+.errorText {
+  color: #721c24;
+  font-family: monospace;
+}
+
+.flag {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 5px;
+  font-size: 1.2rem;
+}
+
+.flag code {
+  background: #fff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  font-family: monospace;
+  color: #d63384;
+}
+
+.userInfo {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 5px;
+}
+
+.queryBox {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-left: 4px solid #667eea;
+  border-radius: 3px;
+}
+
+.queryBox strong {
+  color: #667eea;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.queryBox pre {
+  margin: 0;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  overflow-x: auto;
+}
+
+.productList {
+  background: #f8f9fa;
+  border-radius: 5px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.productList h3 {
+  margin-top: 0;
+}
+
+.productList ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.table th {
+  background: #f8f9fa;
+  font-weight: bold;
+  color: #333;
+}
+
+.table tr:hover {
+  background: #f8f9fa;
+}
+
+.queryTime {
+  font-family: monospace;
+  color: #6c757d;
+  margin-top: 0.5rem;
+}
+
+.tips {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tips h3 {
+  color: #667eea;
+  margin-top: 0;
+}
+
+.tips h4 {
+  color: #764ba2;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tips ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.tips li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.code {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 1rem;
+  font-family: monospace;
+  font-size: 0.9rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.sideChannelBox {
+  background: #f0f8ff;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.sideChannelBox h4 {
+  color: #667eea;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.conceptSection {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.conceptSection:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.conceptSection strong {
+  display: block;
+  color: #764ba2;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.conceptSection p {
+  margin: 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+.keyPoint {
+  background: #fff3cd;
+  padding: 0.75rem;
+  border-left: 4px solid #ffc107;
+  border-radius: 3px;
+  font-weight: 500;
+}
+
+.technicalNote {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #e7f3ff;
+  border-left: 3px solid #667eea;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.targetInfo {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  border-radius: 3px;
+}
+
+.targetInfo code {
+  background: #fff;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: monospace;
+  color: #d63384;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .main h1 {
+    font-size: 1.8rem;
+  }
+
+  .challengeBox,
+  .infoBox,
+  .tips {
+    padding: 1rem;
+  }
+
+  .table {
+    font-size: 0.9rem;
+  }
+}

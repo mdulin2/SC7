@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/beercss@3.13.1/dist/cdn/beer.min.css" rel="stylesheet" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@3.13.1/dist/cdn/beer.min.js"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/material-dynamic-colors@1.1.2/dist/cdn/material-dynamic-colors.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.8/dist/htmx.min.js" integrity="sha384-/TgkGk7p307TH7EXJDuUlgG3Ce1UVolAOFopFekQkkXihi5u/6OCvVKyz1W+idaz" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.12/dist/ext/json-enc.js"></script>
+  <script src="https://unpkg.com/json5@2/dist/index.min.js"></script>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"
+    integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="/static/js/three.min.js"></script>
+  <script type="text/javascript" src="/static/js/OBJLoader.js"></script>
+  <script type="text/javascript" src="/static/js/TrackballControls.js"></script>
+  <script type="text/javascript" src="/static/js/render.js"></script>
+  <style>
+    .chat {
+      display: flex;
+      flex-direction: column;
+      max-width: 50vw;
+      min-width: 30vw;
+      inset: auto 0 0 auto!important;
+      padding-bottom: 2rem!important;
+      &:is(.active,[open]):is(.left,.right,.top,.bottom,.max) {
+        transform: translate(-1rem, 1rem);
+      }
+
+      &> article {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+
+        & h1 { font-size: 1.5rem; }
+        & h2 { font-size: 1.4rem; }
+        & h3 { font-size: 1.3rem; }
+        & h4 { font-size: 1.2rem; }
+        & h5 { font-size: 1.1rem; }
+        & h6 { font-size: 1.0rem; }
+      }
+
+      & p > span {
+        padding: .2rem 1rem .2rem 1rem;
+
+        &.primary { float: right; }
+      }
+    }
+
+    .chat-button {
+        margin: 2rem;
+    }
+
+    .obj-container {
+      min-height: 70vh;
+    }
+    #productPageDescription {
+      position: absolute;
+      bottom: 0;
+    }
+    .product-heading {
+      & h1 {
+        opacity: 0.25;
+        height: 3rem;
+      }
+      & h2 {
+        line-height: 0;
+        height: 0;
+      }
+    }
+
+    img {
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+  <link href="/static/style.css" rel="stylesheet" />
+</head>
+<body class="dark">
+  <main class="container responsive">
+    <nav>
+      {% block heading %}{% endblock %}
+      <div class="max"></div>
+      {% include '_nav_login.html' %}
+    </nav>
+    {% block content %}{% endblock %}
+  </main>
+  {% include '_chat.html' %}
+  <button class="chat-button bottom circle extra fixed right extend"
+          onclick="chatDialog.classList.add('active')">
+    <i>assistant</i>
+    <span>Copilot</span>
+  </button>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<article
+  id="challengeCard"
+  {% if swap %}hx-swap-oob="true"{% endif %}
+>
+  <h6>{{ challenge.title }}</h6>
+  <div class="medium-line">
+    {{ challenge.description | safe }}
+  </div>
+</article>

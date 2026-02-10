@@ -1,0 +1,49 @@
+<nav id="challengeNav"
+   class="l m left"
+   hx-boost="true"
+   {% if swap %}hx-swap-oob="true"{% endif %}
+>
+  <header>
+    <div class="logo"><span>Fix</span><span>The</span><span>Vuln</span></div>
+  </header>
+  <div class="space"></div>
+  {% for chal in challenges %}
+    {% if chal %}
+      <a
+          class="{% if challenge.chal_id == chal.chal_id %}active{% endif %}"
+          href="/challenges/{{ chal.chal_id }}"
+      >
+        <i>counter_{{ loop.index }}</i>
+        <div>{{ chal.title }}</div>
+        {% if chal.solved %}
+          <div class="badge primary">Solved</div>
+        {% endif %}
+      </a>
+    {% endif %}
+  {% endfor %}
+  <div class="space max"></div>
+</nav>
+<nav id="challengeNavSm"
+     class="s top"
+     hx-boost="true"
+     {% if swap %}hx-swap-oob="true"{% endif %}
+>
+  <header class="max">
+    <div class="logo s"><span>Fix</span><span>The</span><span>Vuln</span></div>
+  </header>
+  {% for chal in challenges %}
+    {% if chal %}
+      <a
+          class="{% if challenge.chal_id == chal.chal_id %}active{% endif %} responsive"
+          href="/challenges/{{ chal.chal_id }}"
+      >
+        <i>counter_{{ loop.index }}</i>
+        <div>{{ chal.title }}</div>
+        {% if chal.solved %}
+          <div class="badge primary">Solved</div>
+        {% endif %}
+      </a>
+    {% endif %}
+  {% endfor %}
+  <div class="space max"></div>
+</nav>

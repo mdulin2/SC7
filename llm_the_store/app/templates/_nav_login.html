@@ -1,0 +1,83 @@
+{% include '_nav_login_button.html' %}
+
+<div id="loginContainer" class="dialog-code">
+  <div id="loginOverlay" class="overlay blur"></div>
+  <dialog id="loginDialog" class="medium-width">
+    <div>
+      <div class="tabs">
+        <a data-ui="#loginTab" class="active" onclick="loginFlashMessage.innerText=''">Sign In</a>
+        <a data-ui="#signUpTab" onclick="loginFlashMessage.innerText=''">Sign Up</a>
+      </div>
+      <div id="loginTab" class="page padding active">
+        <form
+          id="loginForm"
+          hx-post="/login"
+          hx-target="#loginFlashMessage"
+        >
+          <fieldset class="no-border">
+            <div class="field fill round border">
+              <input name="username" placeholder="Username" autofocus>
+              <output id="loginFlashMessage" class="invalid">{{ error }}</output>
+            </div>
+            <div class="field fill round border">
+              <input name="password" type="password" placeholder="Password">
+              <output></output>
+            </div>
+            <nav class="right-align no-space">
+              <button class="transparent link"
+                      type="reset"
+                      onclick="loginOverlay.classList.remove('active'); loginDialog.close();"
+              >
+                Cancel
+              </button>
+              <div class="max"></div>
+              <button type="submit">Log In</button>
+            </nav>
+          </fieldset>
+        </form>
+      </div>
+      <div id="signUpTab" class="page padding">
+        <form
+            id="signUpForm"
+            hx-post="/signup"
+            hx-target="#loginFlashMessage"
+        >
+          <fieldset class="no-border">
+            <div class="field fill round border">
+              <input name="username" placeholder="Username" autofocus>
+              <output id="loginFlashMessage" class="invalid">{{ error }}</output>
+            </div>
+            <div class="field fill round border">
+              <input name="password" type="password" placeholder="Password">
+              <output></output>
+            </div>
+            <div class="field fill round border">
+              <input name="passwordConfirm" type="password" placeholder="Confirm Password">
+              <output></output>
+            </div>
+            <nav class="right-align no-space">
+              <button class="transparent link"
+                      type="reset"
+                      onclick="loginOverlay.classList.remove('active'); loginDialog.close()"
+              >
+
+                Cancel
+              </button>
+              <div class="max"></div>
+              <button type="submit">Sign Up</button>
+            </nav>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </dialog>
+</div>
+
+<script>
+  document.body.addEventListener('loginSuccessful', () => {
+    signUpForm?.reset?.();
+    loginForm?.reset?.();
+    loginOverlay.classList.remove('active');
+    loginDialog.close();
+  });
+</script>

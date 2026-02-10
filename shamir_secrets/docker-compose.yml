@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  shamir_secrets:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "2222:22" # Map host port 2222 to container port 22

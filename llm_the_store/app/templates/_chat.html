@@ -1,0 +1,28 @@
+<dialog id="chatDialog" class="bottom chat">
+  <nav>
+    <h5>Copilot</h5>
+    <div class="space max"></div>
+    <button class="circle transparent" onclick="chatDialog.classList.remove('active')"><i>close</i></button>
+  </nav>
+  {% include '_chat_history.html' %}
+
+  <footer>
+    <form id="chatMessage"
+      hx-ext="json-enc"
+      hx-post="/chat"
+      hx-target="#chatHistory"
+      hx-indicator="#chatSpinner"
+      hx-swap="outerHTML scroll:bottom"
+      hx-on::before-request="chatOnSubmit(this, event)"
+      hx-on::after-request="this.message.focus()"
+    >
+      <div id="chatMessageField" class="field">
+        <input name="message" placeholder="Type a message...">
+        <i>send</i>
+        <input type="hidden" name="chatHistory" value="{{- chat_history -}}">
+      </div>
+    </form>
+  </footer>
+</dialog>
+
+<script src="/static/js/chat.js"></script>

@@ -1,0 +1,533 @@
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Righteous&family=Fredoka+One&display=swap" rel="stylesheet">
+    </head>
+
+    <style>
+        /* Base tile styling with 3D appearance */
+        table td {
+            width: 120px;
+            height: 120px;
+            border: 8px solid white;
+            background: linear-gradient(145deg, #ffffff, #e6e6e6);
+            box-shadow:
+                8px 8px 16px rgba(0, 0, 0, 0.3),
+                -4px -4px 12px rgba(255, 255, 255, 0.7),
+                inset 0 0 0 rgba(255, 255, 255, 0);
+            border-radius: 12px;
+            position: relative;
+            transition: all 0.3s ease;
+            transform-style: preserve-3d;
+        }
+
+        /* Hover effect for tiles */
+        table td:not(:empty):hover {
+            transform: translateY(-2px);
+            box-shadow:
+                10px 10px 20px rgba(0, 0, 0, 0.4),
+                -5px -5px 15px rgba(255, 255, 255, 0.8);
+        }
+
+        /* Images inside tiles */
+        table td img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        /* Active tile with pulsing glow */
+        .tile-active {
+            border: 6px solid #ffd700 !important;
+            background: linear-gradient(145deg, #fffbe6, #fff4cc) !important;
+            box-shadow:
+                0 0 30px 15px rgba(255, 215, 0, 0.9),
+                0 0 60px 25px rgba(255, 215, 0, 0.7),
+                0 0 90px 35px rgba(255, 215, 0, 0.5),
+                8px 8px 16px rgba(0, 0, 0, 0.3),
+                inset 0 0 30px rgba(255, 255, 255, 0.8) !important;
+            animation: pulse-glow 1.5s ease-in-out infinite;
+        }
+
+        /* Final selected tile with blinking effect */
+        .tile-selected {
+            border: 6px solid #ffd700 !important;
+            background: linear-gradient(145deg, #fffbe6, #fff4cc) !important;
+            box-shadow:
+                0 0 30px 10px rgba(255, 215, 0, 0.8),
+                0 0 50px 15px rgba(255, 215, 0, 0.6),
+                8px 8px 16px rgba(0, 0, 0, 0.3),
+                inset 0 0 30px rgba(255, 255, 255, 0.7) !important;
+            animation:
+                blink-glow 0.5s ease-in-out 4,
+                winner-grow 1.5s ease-out forwards;
+            transform-origin: center;
+            z-index: 10;
+            position: relative;
+        }
+
+        /* Pulsing glow animation */
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow:
+                    0 0 30px 15px rgba(255, 215, 0, 0.9),
+                    0 0 60px 25px rgba(255, 215, 0, 0.7),
+                    0 0 90px 35px rgba(255, 215, 0, 0.5),
+                    8px 8px 16px rgba(0, 0, 0, 0.3),
+                    inset 0 0 30px rgba(255, 255, 255, 0.8);
+            }
+            50% {
+                box-shadow:
+                    0 0 50px 25px rgba(255, 215, 0, 1),
+                    0 0 100px 40px rgba(255, 215, 0, 0.9),
+                    0 0 150px 60px rgba(255, 215, 0, 0.7),
+                    8px 8px 16px rgba(0, 0, 0, 0.3),
+                    inset 0 0 50px rgba(255, 255, 255, 1);
+            }
+        }
+
+        /* Blinking animation for final selection */
+        @keyframes blink-glow {
+            0%, 100% {
+                box-shadow:
+                    0 0 30px 10px rgba(255, 215, 0, 0.8),
+                    0 0 50px 15px rgba(255, 215, 0, 0.6),
+                    8px 8px 16px rgba(0, 0, 0, 0.3),
+                    inset 0 0 30px rgba(255, 255, 255, 0.7);
+                border-color: #ffd700;
+            }
+            50% {
+                box-shadow:
+                    0 0 40px 15px rgba(255, 255, 255, 1),
+                    0 0 70px 25px rgba(255, 255, 255, 0.8),
+                    8px 8px 16px rgba(0, 0, 0, 0.3),
+                    inset 0 0 40px rgba(255, 255, 255, 1);
+                border-color: #ffffff;
+            }
+        }
+
+        /* Winner grow and bounce animation */
+        @keyframes winner-grow {
+            0% {
+                transform: scale(1);
+            }
+            15% {
+                transform: scale(1.25) rotate(3deg);
+            }
+            30% {
+                transform: scale(1.15) rotate(-3deg);
+            }
+            45% {
+                transform: scale(1.25) rotate(2deg);
+            }
+            60% {
+                transform: scale(1.15) rotate(-2deg);
+            }
+            75% {
+                transform: scale(1.2) rotate(1deg);
+            }
+            100% {
+                transform: scale(1.15) rotate(0deg);
+            }
+        }
+
+        /* Table styling */
+        table {
+            border-collapse: separate;
+            border-spacing: 10px;
+            padding: 20px;
+            background-repeat: no-repeat;
+            background-size: 60%;
+            background-position: center;
+            background-image: url('images/press_your_luck_background.jpeg');
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Typography */
+        body {
+            font-family: 'Righteous', cursive;
+        }
+
+        /* Press button styling */
+        #press {
+            background: radial-gradient(circle, #ff4444, #cc0000);
+            border: 6px solid #ffcc00;
+            border-radius: 50%;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(255, 68, 68, 0.6),
+                inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        #press:hover {
+            transform: scale(1.05);
+            box-shadow:
+                0 10px 25px rgba(0, 0, 0, 0.5),
+                0 0 40px rgba(255, 68, 68, 0.8),
+                inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        #press:active {
+            transform: scale(0.95) translateY(3px);
+            box-shadow:
+                0 4px 10px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(255, 68, 68, 0.6),
+                inset 0 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        #press.active-pulse {
+            animation: button-pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes button-pulse {
+            0%, 100% {
+                box-shadow:
+                    0 8px 20px rgba(0, 0, 0, 0.4),
+                    0 0 30px rgba(255, 68, 68, 0.6),
+                    0 0 60px rgba(255, 204, 0, 0.4),
+                    inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+                border-color: #ffcc00;
+            }
+            50% {
+                box-shadow:
+                    0 8px 20px rgba(0, 0, 0, 0.4),
+                    0 0 50px rgba(255, 68, 68, 1),
+                    0 0 100px rgba(255, 204, 0, 0.8),
+                    inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+                border-color: #fff;
+            }
+        }
+
+        /* Start Game button styling */
+        #startGame {
+            background: linear-gradient(145deg, #4CAF50, #45a049);
+            border: 4px solid #2d7a2e;
+            border-radius: 12px;
+            color: white;
+            padding: 15px 40px;
+            font-size: 24px;
+            font-family: 'Bungee', cursive;
+            cursor: pointer;
+            box-shadow:
+                0 6px 15px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transition: all 0.2s ease;
+            margin-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        #startGame:hover {
+            background: linear-gradient(145deg, #5dbf61, #4CAF50);
+            transform: translateY(-2px);
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        }
+
+        #startGame:active {
+            transform: translateY(1px);
+            box-shadow:
+                0 3px 8px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        /* Scoreboard styling */
+        .scoreboard {
+            background: linear-gradient(145deg, #1a1a2e, #0f0f1e);
+            border: 8px solid #ffcc00;
+            border-radius: 20px;
+            padding: 25px 50px;
+            margin: 20px 0;
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.6),
+                inset 0 0 40px rgba(255, 204, 0, 0.2),
+                0 0 60px rgba(255, 204, 0, 0.3);
+            position: relative;
+            min-width: 400px;
+        }
+
+        .scoreboard::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            background: linear-gradient(45deg, #ff0000, #ffcc00, #00ff00, #00ffff, #ff0000);
+            border-radius: 22px;
+            z-index: -1;
+            opacity: 0.3;
+            animation: rainbow-border 3s linear infinite;
+        }
+
+        @keyframes rainbow-border {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .scoreboard-label {
+            font-family: 'Fredoka One', cursive;
+            font-size: 20px;
+            color: #ffcc00;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow:
+                0 0 10px rgba(255, 204, 0, 0.8),
+                0 0 20px rgba(255, 204, 0, 0.4),
+                2px 2px 4px rgba(0, 0, 0, 0.8);
+            margin-bottom: 10px;
+        }
+
+        .scoreboard-value {
+            font-family: 'Bungee', cursive;
+            font-size: 48px;
+            color: #00ff00;
+            text-shadow:
+                0 0 20px rgba(0, 255, 0, 0.8),
+                0 0 40px rgba(0, 255, 0, 0.4),
+                3px 3px 6px rgba(0, 0, 0, 0.9);
+            letter-spacing: 4px;
+        }
+
+        .flag-display {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 400px;
+            background: linear-gradient(135deg, #1a0f2e 0%, #2d1a4e 50%, #3d2a5e 100%);
+            border-right: 12px solid #9d4edd;
+            padding: 40px 30px;
+            box-shadow:
+                8px 0 40px rgba(0, 0, 0, 0.8),
+                0 0 100px rgba(157, 78, 221, 0.6),
+                inset -20px 0 60px rgba(157, 78, 221, 0.3);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: flag-slide-in 0.8s ease-out, flag-pulse 2s ease-in-out infinite 0.8s;
+        }
+
+        .flag-display::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                repeating-linear-gradient(
+                    45deg,
+                    transparent,
+                    transparent 10px,
+                    rgba(157, 78, 221, 0.1) 10px,
+                    rgba(157, 78, 221, 0.1) 20px
+                );
+            pointer-events: none;
+            animation: stripe-scroll 20s linear infinite;
+        }
+
+        @keyframes flag-slide-in {
+            from {
+                transform: translateX(-100%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes flag-pulse {
+            0%, 100% {
+                box-shadow:
+                    8px 0 40px rgba(0, 0, 0, 0.8),
+                    0 0 100px rgba(157, 78, 221, 0.6),
+                    inset -20px 0 60px rgba(157, 78, 221, 0.3);
+            }
+            50% {
+                box-shadow:
+                    8px 0 40px rgba(0, 0, 0, 0.8),
+                    0 0 150px rgba(157, 78, 221, 0.9),
+                    inset -20px 0 80px rgba(157, 78, 221, 0.5);
+            }
+        }
+
+        @keyframes stripe-scroll {
+            0% {
+                background-position: 0 0;
+            }
+            100% {
+                background-position: 100px 100px;
+            }
+        }
+
+        .flag-header {
+            font-family: 'Bungee', cursive;
+            font-size: 48px;
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow:
+                0 0 20px rgba(255, 215, 0, 1),
+                0 0 40px rgba(255, 215, 0, 0.8),
+                0 0 60px rgba(255, 215, 0, 0.6),
+                4px 4px 8px rgba(0, 0, 0, 0.9);
+            margin-bottom: 30px;
+            animation: victory-flash 1s ease-in-out infinite;
+            text-align: center;
+        }
+
+        @keyframes victory-flash {
+            0%, 100% {
+                color: #ffd700;
+                text-shadow:
+                    0 0 20px rgba(255, 215, 0, 1),
+                    0 0 40px rgba(255, 215, 0, 0.8),
+                    0 0 60px rgba(255, 215, 0, 0.6),
+                    4px 4px 8px rgba(0, 0, 0, 0.9);
+            }
+            50% {
+                color: #fff;
+                text-shadow:
+                    0 0 30px rgba(255, 255, 255, 1),
+                    0 0 60px rgba(255, 215, 0, 1),
+                    0 0 90px rgba(255, 215, 0, 0.8),
+                    4px 4px 8px rgba(0, 0, 0, 0.9);
+            }
+        }
+
+        .flag-label {
+            font-family: 'Fredoka One', cursive;
+            font-size: 24px;
+            color: #c77dff;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow:
+                0 0 15px rgba(199, 125, 255, 0.9),
+                3px 3px 6px rgba(0, 0, 0, 0.9);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .flag-value {
+            font-family: 'Righteous', cursive;
+            font-size: 28px;
+            color: #00ff00;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px 30px;
+            border-radius: 10px;
+            border: 3px solid #00ff00;
+            box-shadow:
+                0 0 20px rgba(0, 255, 0, 0.6),
+                inset 0 0 20px rgba(0, 255, 0, 0.2);
+            word-break: break-all;
+            text-align: center;
+            max-width: 340px;
+        }
+
+        .flag-stars {
+            font-size: 60px;
+            margin: 20px 0;
+            animation: star-twinkle 1.5s ease-in-out infinite;
+        }
+
+        @keyframes star-twinkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.2); }
+        }
+
+        .result-message {
+            font-family: 'Righteous', cursive;
+            font-size: 28px;
+            color: #fff;
+            text-shadow:
+                0 0 15px rgba(255, 255, 255, 0.6),
+                3px 3px 6px rgba(0, 0, 0, 0.8);
+            margin: 20px 0;
+            padding: 15px;
+            min-height: 60px;
+        }
+    </style>
+
+    <body style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh;">
+        <table style="table-layout: fixed;">
+            <tr id="row0">
+                <td id="tile_0">0</td>
+                <td id="tile_1">1</td>
+                <td id="tile_2">2</td>
+                <td id="tile_3">3</td>
+                <td id="tile_4">4</td>
+                <td id="tile_5">5</td>
+            </tr>
+            <tr id="row1">
+                <td id="tile_17">17</td>
+                <td></td><td></td><td></td><td></td>
+                <td id="tile_6">6</td>
+            </tr>
+            <tr id="row2">
+                <td id="tile_16">16</td>
+                <td></td><td></td><td></td><td></td>
+                <td id="tile_7">7</td></tr>
+            <tr id="row3">
+                <td id="tile_15">15</td>
+                <td></td><td></td><td></td><td></td>
+                <td id="tile_8">8</td></tr>
+            <tr id="row4">
+                <td id="tile_14">14</td>
+                <td id="tile_13">13</td>
+                <td id="tile_12">12</td>
+                <td id="tile_11">11</td>
+                <td id="tile_10">10</td>
+                <td id="tile_9">9</td>
+            </tr>
+        </table>
+
+        <div style="text-align: center; margin: 30px 0;">
+            <button id="press" class="active-pulse" onClick="press_button()">
+                <img style="width: 100px; height: 100px;" src="images/red_button.png">
+            </button>
+            <br/>
+            <button id="startGame" onClick="listenToGame()">
+                Start Game
+            </button>
+        </div>
+
+        <div class="scoreboard">
+            <div class="scoreboard-label">Total Winnings</div>
+            <div class="scoreboard-value" id="moneyData">$0</div>
+        </div>
+
+        <div id="flagData" class="flag-display" style="display:none">
+            <div class="flag-header">WINNER!</div>
+            <div class="flag-stars">⭐ ⭐ ⭐</div>
+            <div class="flag-label">YOU HACKED THE GAME!</div>
+            <div class="flag-value" id="flagText"></div>
+        </div>
+
+        <div class="result-message" id="rewardResult"></div>
+    </body>
+</html>
+ 
+
+<script type="text/javascript" src="code.js">
+
+</script>
+
+<style>
+    body {
+    background: radial-gradient(circle at center, #ffe066 0%, #ff5e62 100%);
+    }
+</style>

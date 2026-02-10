@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Client Side Hacking</title>
+    </head>
+    <body>
+        <div class="register">
+            <h1>Submit with the Checkbox enabled</h1> 
+            
+            <form id="checkboxForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name">
+                    <label for="disabledCheckbox">Disabled Checkbox:</label>
+                    <input type="checkbox" id="disabledCheckbox" disabled>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="responseContainer"></div>
+        </div>
+        <script>
+            document.getElementById('checkboxForm').addEventListener('submit', function(event) {
+                event.preventDefault();
+                
+                const name = document.getElementById('name').value;
+                const isChecked = document.getElementById('disabledCheckbox').checked;
+                
+                // Make the AJAX request
+                fetch(`http://REPLACE_TEXT/is_checkbox?name=${encodeURIComponent(name)}&checked=${isChecked}`)
+                    .then(response => response.text())
+                    .then(data => {
+                        // Display the response in the page
+                        const responseContainer = document.getElementById('responseContainer');
+                        responseContainer.innerHTML = `<div class="response">${data}</div>`;
+                    })
+                    .catch(error => {
+                        const responseContainer = document.getElementById('responseContainer');
+                        responseContainer.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+                    });
+            });
+        </script>
+        <script src="main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["/bin/sh", "-c", "python3 /app/SimpleSql.py && gunicorn -w 8 -b 0.0.0.0:5000 app:app"]
+    volumes:
+      - ./website:/app
+    expose:
+      - "5000"
+    ports: 
+      - "8080:5000"
+    restart: unless-stopped
+
+

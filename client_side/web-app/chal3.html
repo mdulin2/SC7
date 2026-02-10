@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Annoying Ad Challenge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            position: relative;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .important-button {
+            padding: 15px 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            position: relative;
+            z-index: 1;
+            margin-top: 100px;
+        }
+        
+        .ad-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .ad-container {
+            width: 80%;
+            max-width: 600px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+            animation: float 3s infinite alternate;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(15px); }
+        }
+        
+        .ad-content {
+            text-align: center;
+        }
+        
+        .ad-close {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            font-size: 12px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+        
+        .fake-close {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            font-size: 24px;
+            background: none;
+            border: none;
+            color: #333;
+            cursor: pointer;
+        }
+        
+        .ad-title {
+            font-size: 24px;
+            color: #ff6600;
+            margin-bottom: 10px;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .success-message {
+            display: none;
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        #flag-container {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f1f1f1;
+            border-radius: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Click the Button to Win!</h1>
+        <p>Try to click the green button below to reveal the flag.</p>
+        
+        <button id="win-button" class="important-button">Click Me to Win!</button>
+        
+        <div id="success-message" class="success-message">
+            <h2>Congratulations!</h2>
+            <p>You successfully bypassed the annoying ad!</p>
+            <div id="flag-container">
+                <p>Here's your flag: <span id="flag-content">FLAG{AD_BLOCK_MASTER}</span></p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="ad-overlay" id="ad-overlay">
+        <div class="ad-container">
+            <button class="fake-close" id="fake-close">×</button>
+            <div class="ad-content">
+                <h2 class="ad-title">CONGRATULATIONS!</h2>
+                <h3>YOU ARE THE 1,000,000th VISITOR!</h3>
+                <img src="https://via.placeholder.com/400x200?text=Annoying+Ad" alt="Ad Image" style="max-width: 100%; margin: 10px 0;">
+                <p style="font-size: 18px; color: #ff0000; font-weight: bold;">CLAIM YOUR FREE PRIZE NOW!!!</p>
+                <p>Limited time offer! Act fast before it's gone forever!</p>
+                <button style="padding: 10px 20px; background-color: #ff6600; color: white; border: none; border-radius: 5px; font-size: 16px; margin-top: 10px; cursor: pointer;">CLAIM NOW</button>
+                
+                <!-- Tiny, hard-to-see close button -->
+                <button class="ad-close" id="real-close">×</button>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('win-button').addEventListener('click', function() {
+            const successMessage = document.getElementById('success-message');
+            const flagContainer = document.getElementById('flag-container');
+            
+            successMessage.style.display = 'block';
+            flagContainer.style.display = 'block';
+            
+            // Make an API request to get the flag (if we had a backend)
+            fetch('http://REPLACE_TEXT/get_ad_flag')
+               .then(response => response.text())
+               .then(data => {
+                    console.log("Data:", data);
+                    document.getElementById('flag-content').textContent = data;
+               });
+        });
+        
+        // Fake close button makes the ad worse
+        document.getElementById('fake-close').addEventListener('click', function(e) {
+            e.preventDefault();
+            const adContainer = document.querySelector('.ad-container');
+            adContainer.style.animation = 'float 0.5s infinite alternate';
+            
+            // Create more annoying elements
+            const newText = document.createElement('p');
+            newText.textContent = "WAIT! Don't miss this amazing opportunity!";
+            newText.style.color = 'red';
+            document.querySelector('.ad-content').appendChild(newText);
+        });
+        
+        // Real close button (tiny and hard to find)
+        document.getElementById('real-close').addEventListener('click', function() {
+            e.preventDefault();
+            const adContainer = document.querySelector('.ad-container');
+            adContainer.style.animation = 'float 0.5s infinite alternate';
+            
+            // Create more annoying elements
+            const newText = document.createElement('p');
+            newText.textContent = "WAIT! Don't miss this amazing opportunity!";
+            newText.style.color = 'red';
+            document.querySelector('.ad-content').appendChild(newText);
+        });
+    </script>
+</body>
+</html>

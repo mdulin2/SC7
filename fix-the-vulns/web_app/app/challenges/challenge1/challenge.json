@@ -1,0 +1,5 @@
+{
+  "title": "Input Validation",
+  "description": "<p>This bank has a terrible flaw in its bank transfer feature: it lets you \"transfer\" a negative <code>amount</code> of money, stealing money from someone else!</p><p>Add input validation so that users cannot transfer a negative amount, while keeping the rest of the application intact.</p>",
+  "flag": "SC6{b4nk-3rr0r-1n-y0ur-f4v0r}"
+}

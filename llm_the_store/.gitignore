@@ -1,0 +1,8 @@
+.python-version
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.DS_Store
+.idea/
+*.db

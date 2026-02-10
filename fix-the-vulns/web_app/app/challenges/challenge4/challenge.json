@@ -1,0 +1,5 @@
+{
+  "title": "Mass Assignment",
+  "description": "<p>This web app lets you update your user profile. And much more, it turns out!</p><p>Although the server only updates the user fields that are present in the request's form input, it naively updates <em>any</em> field that happens to be in the request. By adding a <code>role</code> of <code>ADMIN</code> to the request, an attacker can become an admin!</p><p>Fix the mass-assignment vulnerability by only allowing <code>name</code> and <code>bio</code> to be updated.</p>",
+  "flag": "SC6{th1s-h4pp3ns-all-th3-h3ckin-t1me}"
+}

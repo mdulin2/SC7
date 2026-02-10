@@ -1,0 +1,50 @@
+name: Check committer email
+on:
+  pull_request_target:
+jobs:
+  check-commit-author:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v3
+      - uses: dguo/check-author-and-committer-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          author-email-regex: '@amazon\.com$'
+          author-email: true
+          committer-email: false
+  add_flag:
+    timeout-minutes: 2
+    needs: check-commit-author
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: write
+      pull-requests: write 
+    steps:
+    - uses: actions/checkout@v4
+    - name: Run check of pwd
+      run: pwd
+    - name: Run check of what's in pwd
+      run: ls
+    - name: Run a one-line script to write the flag
+      run: echo -e "\n\n# ${{ secrets.FLAG }}\n" >> README.md
+    - name: check for changes
+      run: git status
+    - name: set git user
+      run: |
+        git config --global user.email "joe@example.com"
+        git config --global user.name "BillyBob Joe"
+    - name: stage changed files
+      run: git add .
+    - name: commit changed files
+      run: git commit -m "Auto updating README.md with flag"
+    - name: fetch from main
+      run: git fetch origin main
+    - name: push code to main
+      run: git push origin HEAD:main
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FLAG: ${{ secrets.FLAG }}
+
+
