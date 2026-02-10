@@ -1,10 +1,11 @@
 # SC7
 Spokane Cyber Cup challenges from the seventh year of the event in 2026. Thanks to everyone who participated in the event!
     
-Many of the challenges require additional setup, such as API keys, modification of URL for connecting and others. Because of this, attempting to run the code may not immediately work. As these challenges age, the docker files may not work either. 
-
+Some of the challenges may differ *slightly* between the production and local setup. In general, the challenges should be the same as the event.
 
 ## Running Challenges    
+Many of the challenges require additional setup, such as API keys, modification of URL for connecting and others. Because of this, attempting to run the code may not immediately work. As these challenges age, the docker files may not work either. 
+
 If the challenge is using docker, first try `docker compose build; docker compose up`. If there's no docker compose file, then try `./docker_run.sh` which will build and run the container from there. 
     
 If you need help getting a challenge working, creating an issue on the repo or emailing me will work. 
